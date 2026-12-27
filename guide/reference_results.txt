@@ -1,0 +1,8 @@
+Reference QA results (synthetic—not employer data)
+Applications: 800
+Screened: 745
+Interviews: 378
+Offers: 158
+Hires: 109
+Avg days to hire: 26.31
+Decided offer acceptance: 73.65%

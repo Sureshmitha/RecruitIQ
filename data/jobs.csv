@@ -1,0 +1,9 @@
+job_id,job_title,department,open_positions
+J01,Data Analyst,Data,4
+J02,Data Engineer,Data,3
+J03,Software Engineer,Engineering,5
+J04,QA Engineer,Engineering,3
+J05,AI Engineer,AI,3
+J06,Business Analyst,Product,2
+J07,Cloud Engineer,Infrastructure,2
+J08,Product Analyst,Product,2

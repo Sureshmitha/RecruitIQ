@@ -1,0 +1,13 @@
+-- Create these measures on the Applications table after importing the clean CSV.
+Applications Count = COUNTROWS(Applications)
+Screened = COUNT(Applications[screening_date])
+Interviews = COUNT(Applications[interview_date])
+Offers = COUNT(Applications[offer_date])
+Hires = COUNT(Applications[hire_date])
+Hiring Rate = DIVIDE([Hires], [Applications Count], 0)
+Accepted Offers = CALCULATE(COUNTROWS(Applications), Applications[offer_status] = "Accepted")
+Declined Offers = CALCULATE(COUNTROWS(Applications), Applications[offer_status] = "Declined")
+Offer Acceptance Rate = DIVIDE([Accepted Offers], [Accepted Offers]+[Declined Offers], 0)
+Avg Days to Hire = AVERAGEX(FILTER(Applications, NOT(ISBLANK(Applications[hire_date]))), DATEDIFF(Applications[application_date], Applications[hire_date], DAY))
+
+Format rates as percentages; average days as a decimal. Make a simple funnel using cards or a separate stage table.

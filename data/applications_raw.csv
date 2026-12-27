@@ -1,0 +1,813 @@
+application_id,candidate_id,job_id,source,application_date,screening_score,screening_date,interview_date,offer_date,offer_status,hire_date,final_status
+A0650,C0650,J01,Job Board,2026-07-03,73,2026-07-08,2026-07-14,2026-07-17,Accepted,2026-07-29,Hired
+A0514,C0514,J01,Referral,2026-10-08,52,2026-10-14,2026-10-24,,Not Offered,,Rejected at Interview
+A0115,C0115,J07,Campus,2026-07-31,98,2026-08-04,,,Not Offered,,Rejected at Screening
+A0288,C0288,J08, campus ,2026-09-06,29,2026-09-07,,,Not Offered,,Rejected at Screening
+A0321,C0321,J01,Job Board,2026-10-02,43,2026-10-05,,,Not Offered,,Rejected at Screening
+A0736,C0736,J03,LinkedIn,2026-07-07,62,2026-07-13,2026-07-16,2026-07-17,Declined,,Offer Declined
+A0515,C0515,J07,Job Board,2026-08-25,34,2026-08-31,2026-09-07,2026-09-08,Accepted,2026-09-20,Hired
+A0478,C0478,J03,Job Board,2026-09-10,31,2026-09-11,2026-09-20,,Not Offered,,Rejected at Interview
+A0001,C0001,J05, linkedin ,2026-08-05,56,2026-08-07,2026-08-17,2026-08-21,Accepted,2026-08-27,Hired
+A0329,C0329,J06, job board ,2026-08-08,35,2026-08-14,2026-08-20,2026-08-23,Declined,,Offer Declined
+A0127,C0127,J01,Career Website,2026-08-15,98,2026-08-18,2026-08-26,2026-08-31,Declined,,Offer Declined
+A0471,C0471,J01,Career Website,2026-08-26,59,2026-09-01,,,Not Offered,,Rejected at Screening
+A0178,C0178,J05,Job Board,2026-10-20,44,2026-10-23,,,Not Offered,,Rejected at Screening
+A0219,C0219,J01,Career Website,2026-10-20,32,2026-10-21,2026-10-25,2026-10-31,Accepted,2026-11-20,Hired
+A0059,C0059,J05,LinkedIn,2026-07-26,,,,,Not Offered,,Application Pending
+A0617,C0617,J04,Career Website,2026-09-11,48,2026-09-16,,,Not Offered,,Rejected at Screening
+A0584,C0584,J03,Career Website,2026-09-10,96,2026-09-13,2026-09-20,,Not Offered,,Rejected at Interview
+A0045,C0045,J03,Referral,2026-10-20,77,2026-10-25,,,Not Offered,,Rejected at Screening
+A0235,C0235,J02,Career Website,2026-10-15,90,2026-10-20,2026-10-29,,Not Offered,,Rejected at Interview
+A0307,C0307,J01,LinkedIn,2026-08-08,86,2026-08-09,,,Not Offered,,Rejected at Screening
+A0409,C0409,J01,LinkedIn,2026-10-17,,,,,Not Offered,,Application Pending
+A0287,C0287,J05,Career Website,2026-07-18,94,2026-07-22,,,Not Offered,,Rejected at Screening
+A0133,C0133,J05,Campus,2026-10-17,96,2026-10-20,2026-10-26,,Not Offered,,Rejected at Interview
+A0413,C0413,J01,Career Website,2026-08-24,36,2026-08-27,,,Not Offered,,Rejected at Screening
+A0011,C0011,J05,LinkedIn,2026-07-18,56,2026-07-24,2026-08-01,,Not Offered,,Rejected at Interview
+A0373,C0373,J03,Job Board,2026-07-23,53,2026-07-28,,,Not Offered,,Rejected at Screening
+A0727,C0727,J03,Campus,2026-07-11,42,2026-07-17,,,Not Offered,,Rejected at Screening
+A0046,C0046,J02,LinkedIn,2026-10-11,,,,,Not Offered,,Application Pending
+A0554,C0554,J01,LinkedIn,2026-09-22,51,2026-09-28,2026-10-01,2026-10-07,Accepted,2026-10-19,Hired
+A0619,C0619,J01,LinkedIn,2026-08-03,94,2026-08-06,,,Not Offered,,Rejected at Screening
+A0445,C0445,J07,Referral,2026-09-03,63,2026-09-05,,,Not Offered,,Rejected at Screening
+A0574,C0574,J01,Job Board,2026-07-06,86,2026-07-09,2026-07-15,,Not Offered,,Rejected at Interview
+A0690,C0690,J06,Job Board,2026-07-27,,,,,Not Offered,,Application Pending
+A0369,C0369,J04,Career Website,2026-09-04,71,2026-09-05,,,Not Offered,,Rejected at Screening
+A0038,C0038,J06,Career Website,2026-09-24,95,2026-09-27,2026-10-01,2026-10-02,Declined,,Offer Declined
+A0674,C0674,J05,Job Board,2026-08-29,82,2026-08-30,2026-09-09,2026-09-13,Accepted,2026-09-17,Hired
+A0007,C0007,J07,Career Website,2026-08-28,71,2026-08-30,2026-09-05,,Not Offered,,Rejected at Interview
+A0202,C0202,J07,Career Website,2026-08-09,90,2026-08-13,2026-08-19,2026-08-25,Accepted,2026-09-09,Hired
+A0246,C0246,J08,LinkedIn,2026-10-27,81,2026-11-02,2026-11-07,,Not Offered,,Rejected at Interview
+A0330,C0330,J03,Career Website,2026-07-18,98,2026-07-22,2026-08-01,,Not Offered,,Rejected at Interview
+A0204,C0204,J07,Career Website,2026-07-24,88,2026-07-30,,,Not Offered,,Rejected at Screening
+A0764,C0764,J01,Career Website,2026-08-13,30,2026-08-17,,,Not Offered,,Rejected at Screening
+A0157,C0157,J03,Referral,2026-07-15,60,2026-07-20,2026-07-30,,Not Offered,,Rejected at Interview
+A0691,C0691,J03,Job Board,2026-07-28,26,2026-08-03,2026-08-06,2026-08-11,Accepted,2026-08-15,Hired
+A0154,C0154,J03,LinkedIn,2026-07-11,36,2026-07-15,,,Not Offered,,Rejected at Screening
+A0217,C0217,J03,Career Website,2026-08-22,98,2026-08-23,2026-08-26,,Not Offered,,Rejected at Interview
+A0507,C0507,J08,Career Website,2026-10-09,89,2026-10-11,2026-10-14,2026-10-16,Accepted,2026-10-30,Hired
+A0550,C0550,J07,Job Board,2026-09-22,80,2026-09-27,,,Not Offered,,Rejected at Screening
+A0279,C0279,J07,LinkedIn,2026-10-01,49,2026-10-02,,,Not Offered,,Rejected at Screening
+A0291,C0291,J04,LinkedIn,2026-09-03,80,2026-09-05,2026-09-09,2026-09-14,Accepted,2026-09-29,Hired
+A0002,C0002,J02,Career Website,2026-07-04,96,2026-07-06,,,Not Offered,,Rejected at Screening
+A0164,C0164,J06,Job Board,2026-08-07,,,,,Not Offered,,Application Pending
+A0392,C0392,J08,Job Board,2026-08-15,86,2026-08-20,2026-08-30,2026-09-02,Accepted,2026-09-16,Hired
+A0722,C0722,J03,Job Board,2026-10-18,62,2026-10-19,,,Not Offered,,Rejected at Screening
+A0423,C0423,J04,Career Website,2026-08-23,44,2026-08-25,,,Not Offered,,Rejected at Screening
+A0071,C0071,J07,Job Board,2026-09-07,94,2026-09-12,2026-09-18,,Not Offered,,Rejected at Interview
+A0698,C0698,J03, job board ,2026-09-29,29,2026-10-02,,,Not Offered,,Rejected at Screening
+A0243,C0243,J02,LinkedIn,2026-09-10,63,2026-09-12,,,Not Offered,,Rejected at Screening
+A0429,C0429,J02,Career Website,2026-10-04,81,2026-10-07,2026-10-10,2026-10-12,Pending,,Offer Pending
+A0175,C0175,J08,Career Website,2026-10-12,68,2026-10-18,,,Not Offered,,Rejected at Screening
+A0627,C0627,J05,Job Board,2026-07-10,52,2026-07-15,,,Not Offered,,Rejected at Screening
+A0364,C0364,J05,LinkedIn,2026-09-28,80,2026-10-04,2026-10-09,2026-10-13,Accepted,2026-10-18,Hired
+A0632,C0632,J03,Referral,2026-10-04,57,2026-10-07,2026-10-15,2026-10-16,Pending,,Offer Pending
+A0649,C0649,J02,Referral,2026-10-05,58,2026-10-10,,,Not Offered,,Rejected at Screening
+A0322,C0322,J02,Career Website,2026-08-30,37,2026-09-03,,,Not Offered,,Rejected at Screening
+A0795,C0795,J04,Job Board,2026-07-18,67,2026-07-20,,,Not Offered,,Rejected at Screening
+A0532,C0532,J04,Referral,2026-07-20,71,2026-07-24,,,Not Offered,,Rejected at Screening
+A0153,C0153,J05,Career Website,2026-08-10,57,2026-08-13,,,Not Offered,,Rejected at Screening
+A0273,C0273,J06,LinkedIn,2026-08-07,54,2026-08-13,,,Not Offered,,Rejected at Screening
+A0142,C0142,J04,LinkedIn,2026-10-09,67,2026-10-11,,,Not Offered,,Rejected at Screening
+A0757,C0757,J05,LinkedIn,2026-09-28,67,2026-10-02,2026-10-11,,Not Offered,,Rejected at Interview
+A0614,C0614,J08,Referral,2026-07-08,70,2026-07-14,2026-07-17,2026-07-19,Accepted,2026-08-09,Hired
+A0072,C0072,J01,Career Website,2026-09-25,76,2026-10-01,2026-10-05,,Not Offered,,Rejected at Interview
+A0270,C0270,J05,LinkedIn,2026-10-12,78,2026-10-17,,,Not Offered,,Rejected at Screening
+A0791,C0791,J05,LinkedIn,2026-08-28,84,2026-08-30,2026-09-06,,Not Offered,,Rejected at Interview
+A0300,C0300,J05,LinkedIn,2026-10-04,69,2026-10-05,2026-10-08,2026-10-15,Accepted,2026-10-31,Hired
+A0032,C0032,J04,LinkedIn,2026-09-04,,,,,Not Offered,,Application Pending
+A0004,C0004,J03,Career Website,2026-08-14,58,2026-08-15,,,Not Offered,,Rejected at Screening
+A0775,C0775,J02,Campus,2026-07-13,71,2026-07-18,2026-07-23,2026-07-25,Accepted,2026-08-02,Hired
+A0468,C0468,J01,Job Board,2026-10-24,57,2026-10-30,,,Not Offered,,Rejected at Screening
+A0223,C0223,J02,LinkedIn,2026-09-12,78,2026-09-17,2026-09-27,2026-09-30,Accepted,2026-10-16,Hired
+A0561,C0561,J03,Referral,2026-08-06,32,2026-08-08,,,Not Offered,,Rejected at Screening
+A0137,C0137,J01,LinkedIn,2026-09-07,42,2026-09-11,,,Not Offered,,Rejected at Screening
+A0444,C0444,J08,Job Board,2026-08-13,53,2026-08-19,,,Not Offered,,Rejected at Screening
+A0541,C0541,J05,Career Website,2026-08-12,39,2026-08-16,,,Not Offered,,Rejected at Screening
+A0242,C0242,J03,Career Website,2026-07-23,83,2026-07-28,2026-08-03,,Not Offered,,Rejected at Interview
+A0386,C0386,J01,LinkedIn,2026-10-15,53,2026-10-17,2026-10-20,,Not Offered,,Rejected at Interview
+A0416,C0416,J02,Job Board,2026-09-11,32,2026-09-13,,,Not Offered,,Rejected at Screening
+A0037,C0037,J03,LinkedIn,2026-10-15,94,2026-10-21,,,Not Offered,,Rejected at Screening
+A0336,C0336,J06,Career Website,2026-07-28,79,2026-07-29,,,Not Offered,,Rejected at Screening
+A0483,C0483,J08,Career Website,2026-07-07,53,2026-07-11,,,Not Offered,,Rejected at Screening
+A0027,C0027,J01,Job Board,2026-10-18,,,,,Not Offered,,Application Pending
+A0441,C0441,J05,Job Board,2026-08-03,63,2026-08-05,,,Not Offered,,Rejected at Screening
+A0009,C0009,J05,Job Board,2026-10-08,32,2026-10-10,,,Not Offered,,Rejected at Screening
+A0767,C0767,J06,LinkedIn,2026-09-17,,,,,Not Offered,,Application Pending
+A0773,C0773,J03,Campus,2026-09-17,29,2026-09-22,,,Not Offered,,Rejected at Screening
+A0113,C0113,J02,LinkedIn,2026-10-01,63,2026-10-06,,,Not Offered,,Rejected at Screening
+A0039,C0039,J01,LinkedIn,2026-07-27,68,2026-07-29,,,Not Offered,,Rejected at Screening
+A0637,C0637,J05,Job Board,2026-07-13,63,2026-07-14,,,Not Offered,,Rejected at Screening
+A0281,C0281,J03,Campus,2026-07-02,52,2026-07-04,2026-07-13,,Not Offered,,Rejected at Interview
+A0578,C0578,J02,LinkedIn,2026-08-04,85,2026-08-09,2026-08-17,2026-08-23,Declined,,Offer Declined
+A0144,C0144,J03,LinkedIn,2026-10-24,25,2026-10-27,2026-10-31,,Not Offered,,Rejected at Interview
+A0476,C0476,J01,Referral,2026-07-02,92,2026-07-08,2026-07-15,,Not Offered,,Rejected at Interview
+A0424,C0424,J08,LinkedIn,2026-07-14,97,2026-07-15,,,Not Offered,,Rejected at Screening
+A0389,C0389,J03,LinkedIn,2026-09-12,80,2026-09-18,2026-09-26,2026-09-28,Declined,,Offer Declined
+A0131,C0131,J07,Career Website,2026-09-03,59,2026-09-05,,,Not Offered,,Rejected at Screening
+A0592,C0592,J01,Career Website,2026-10-06,35,2026-10-07,2026-10-15,2026-10-17,Declined,,Offer Declined
+A0537,C0537,J07,LinkedIn,2026-09-22,66,2026-09-23,2026-09-29,,Not Offered,,Rejected at Interview
+A0245,C0245,J07,Career Website,2026-08-14,,,,,Not Offered,,Application Pending
+A0685,C0685,J01,Career Website,2026-07-16,60,2026-07-19,,,Not Offered,,Rejected at Screening
+A0551,C0551,J05,Career Website,2026-10-29,86,2026-11-02,,,Not Offered,,Rejected at Screening
+A0631,C0631,J03,Referral,2026-10-14,66,2026-10-19,,,Not Offered,,Rejected at Screening
+A0319,C0319,J05,LinkedIn,2026-08-17,75,2026-08-21,,,Not Offered,,Rejected at Screening
+A0526,C0526,J05,LinkedIn,2026-09-11,71,2026-09-14,2026-09-21,2026-09-23,Declined,,Offer Declined
+A0355,C0355,J04,Career Website,2026-07-28,36,2026-07-29,2026-08-06,2026-08-10,Accepted,2026-08-18,Hired
+A0212,C0212,J05,LinkedIn,2026-09-17,61,2026-09-23,2026-09-26,2026-09-27,Accepted,2026-10-15,Hired
+A0642,C0642,J01,Referral,2026-07-07,95,2026-07-11,2026-07-19,,Not Offered,,Rejected at Interview
+A0766,C0766,J03,Job Board,2026-07-06,56,2026-07-12,2026-07-14,,Not Offered,,Rejected at Interview
+A0192,C0192,J03,LinkedIn,2026-10-28,37,2026-11-03,,,Not Offered,,Rejected at Screening
+A0666,C0666,J01,Job Board,2026-08-30,72,2026-09-01,2026-09-05,2026-09-07,Accepted,2026-09-11,Hired
+A0510,C0510,J07,LinkedIn,2026-07-06,66,2026-07-10,,,Not Offered,,Rejected at Screening
+A0480,C0480,J01,Career Website,2026-09-12,82,2026-09-13,2026-09-16,,Not Offered,,Rejected at Interview
+A0096,C0096,J08,LinkedIn,2026-07-28,58,2026-08-03,2026-08-13,2026-08-14,Accepted,2026-09-02,Hired
+A0591,C0591,J08,Job Board,2026-07-11,51,2026-07-13,2026-07-22,,Not Offered,,Rejected at Interview
+A0440,C0440,J08,Job Board,2026-09-10,61,2026-09-13,2026-09-20,,Not Offered,,Rejected at Interview
+A0272,C0272,J01,Job Board,2026-08-21,81,2026-08-23,,,Not Offered,,Rejected at Screening
+A0781,C0781,J03,LinkedIn,2026-08-30,,,,,Not Offered,,Application Pending
+A0535,C0535,J03,Career Website,2026-07-29,,,,,Not Offered,,Application Pending
+A0048,C0048,J02,Job Board,2026-07-14,73,2026-07-15,2026-07-24,2026-07-31,Declined,,Offer Declined
+A0779,C0779,J03,LinkedIn,2026-10-23,55,2026-10-29,,,Not Offered,,Rejected at Screening
+A0010,C0010,J03,LinkedIn,2026-10-25,97,2026-10-31,2026-11-08,,Not Offered,,Rejected at Interview
+A0403,C0403,J04,Job Board,2026-09-17,70,2026-09-19,,,Not Offered,,Rejected at Screening
+A0558,C0558,J01,Career Website,2026-10-09,68,2026-10-14,,,Not Offered,,Rejected at Screening
+A0499,C0499,J07,Job Board,2026-09-10,74,2026-09-12,,,Not Offered,,Rejected at Screening
+A0679,C0679,J08,LinkedIn,2026-07-24,40,2026-07-26,2026-08-01,2026-08-05,Declined,,Offer Declined
+A0107,C0107,J07,Career Website,2026-09-28,,,,,Not Offered,,Application Pending
+A0222,C0222,J04,Job Board,2026-07-04,35,2026-07-05,,,Not Offered,,Rejected at Screening
+A0261,C0261,J06,Job Board,2026-09-26,35,2026-10-01,,,Not Offered,,Rejected at Screening
+A0611,C0611,J02,LinkedIn,2026-09-20,,,,,Not Offered,,Application Pending
+A0111,C0111,J08,LinkedIn,2026-09-09,43,2026-09-13,,,Not Offered,,Rejected at Screening
+A0232,C0232,J03,Job Board,2026-08-05,40,2026-08-07,2026-08-14,,Not Offered,,Rejected at Interview
+A0735,C0735,J04,Career Website,2026-10-09,,,,,Not Offered,,Application Pending
+A0078,C0078,J02,Job Board,2026-10-07,72,2026-10-09,,,Not Offered,,Rejected at Screening
+A0011,C0011,J05,LinkedIn,2026-07-18,56,2026-07-24,2026-08-01,,Not Offered,,Rejected at Interview
+A0290,C0290,J01,Referral,2026-10-28,86,2026-11-03,2026-11-13,2026-11-14,Accepted,2026-11-26,Hired
+A0720,C0720,J03,Referral,2026-07-26,51,2026-08-01,2026-08-07,,Not Offered,,Rejected at Interview
+A0442,C0442,J07,Job Board,2026-10-11,76,2026-10-17,2026-10-19,,Not Offered,,Rejected at Interview
+A0122,C0122,J03,LinkedIn,2026-09-20,37,2026-09-24,2026-09-26,2026-10-03,Accepted,2026-10-18,Hired
+A0772,C0772,J04,LinkedIn,2026-09-27,85,2026-10-03,2026-10-09,,Not Offered,,Rejected at Interview
+A0258,C0258,J01,Referral,2026-09-27,55,2026-09-28,2026-10-02,2026-10-07,Pending,,Offer Pending
+A0521,C0521,J02,Job Board,2026-10-10,72,2026-10-11,2026-10-14,2026-10-19,Accepted,2026-11-09,Hired
+A0394,C0394,J08,Campus,2026-07-13,56,2026-07-19,,,Not Offered,,Rejected at Screening
+A0539,C0539,J07,LinkedIn,2026-08-02,73,2026-08-04,2026-08-11,,Not Offered,,Rejected at Interview
+A0216,C0216,J04,Referral,2026-07-12,33,2026-07-15,,,Not Offered,,Rejected at Screening
+A0518,C0518,J05,LinkedIn,2026-10-04,99,2026-10-05,2026-10-15,2026-10-22,Accepted,2026-10-28,Hired
+A0621,C0621,J02,Job Board,2026-09-23,93,2026-09-27,,,Not Offered,,Rejected at Screening
+A0675,C0675,J01,Referral,2026-09-30,50,2026-10-04,2026-10-08,,Not Offered,,Rejected at Interview
+A0464,C0464,J03,Job Board,2026-09-04,40,2026-09-07,2026-09-12,,Not Offered,,Rejected at Interview
+A0711,C0711,J05,Career Website,2026-07-30,53,2026-08-01,,,Not Offered,,Rejected at Screening
+A0343,C0343,J05,Career Website,2026-09-12,59,2026-09-18,2026-09-21,2026-09-27,Accepted,2026-10-12,Hired
+A0660,C0660,J07,Career Website,2026-09-29,92,2026-10-01,,,Not Offered,,Rejected at Screening
+A0654,C0654,J01,LinkedIn,2026-08-28,,,,,Not Offered,,Application Pending
+A0628,C0628,J04,LinkedIn,2026-09-06,56,2026-09-11,2026-09-21,2026-09-22,Declined,,Offer Declined
+A0350,C0350,J05,LinkedIn,2026-09-19,64,2026-09-25,2026-09-28,,Not Offered,,Rejected at Interview
+A0410,C0410,J02,LinkedIn,2026-08-13,46,2026-08-17,2026-08-20,2026-08-25,Declined,,Offer Declined
+A0494,C0494,J07,LinkedIn,2026-09-29,47,2026-10-04,,,Not Offered,,Rejected at Screening
+A0020,C0020,J02,Job Board,2026-08-24,52,2026-08-29,,,Not Offered,,Rejected at Screening
+A0163,C0163,J03,LinkedIn,2026-09-15,32,2026-09-16,,,Not Offered,,Rejected at Screening
+A0732,C0732,J08,Job Board,2026-08-29,91,2026-08-30,2026-09-04,,Not Offered,,Rejected at Interview
+A0052,C0052,J02,LinkedIn,2026-08-25,25,2026-08-30,,,Not Offered,,Rejected at Screening
+A0777,C0777,J01,Career Website,2026-07-27,80,2026-07-30,,,Not Offered,,Rejected at Screening
+A0240,C0240,J02,Career Website,2026-08-23,44,2026-08-27,2026-09-05,,Not Offered,,Rejected at Interview
+A0077,C0077,J01,LinkedIn,2026-10-16,27,2026-10-21,2026-10-24,,Not Offered,,Rejected at Interview
+A0669,C0669,J06,Referral,2026-10-14,73,2026-10-20,,,Not Offered,,Rejected at Screening
+A0626,C0626,J03,Job Board,2026-10-22,78,2026-10-25,2026-10-31,,Not Offered,,Rejected at Interview
+A0776,C0776,J05,Campus,2026-08-30,88,2026-09-01,,,Not Offered,,Rejected at Screening
+A0759,C0759,J05,Job Board,2026-07-16,97,2026-07-21,2026-07-27,2026-08-02,Pending,,Offer Pending
+A0317,C0317,J03,Referral,2026-07-06,97,2026-07-12,2026-07-19,,Not Offered,,Rejected at Interview
+A0595,C0595,J01,Campus,2026-09-08,47,2026-09-13,,,Not Offered,,Rejected at Screening
+A0012,C0012,J03,LinkedIn,2026-07-18,90,2026-07-22,2026-07-25,2026-07-27,Declined,,Offer Declined
+A0443,C0443,J08,LinkedIn,2026-08-23,76,2026-08-27,,,Not Offered,,Rejected at Screening
+A0173,C0173,J04,Career Website,2026-08-29,99,2026-09-03,,,Not Offered,,Rejected at Screening
+A0214,C0214,J05,Campus,2026-09-20,47,2026-09-23,2026-09-28,,Not Offered,,Rejected at Interview
+A0186,C0186,J08,Referral,2026-10-05,82,2026-10-07,2026-10-16,,Not Offered,,Rejected at Interview
+A0126,C0126,J03,LinkedIn,2026-10-17,63,2026-10-19,,,Not Offered,,Rejected at Screening
+A0692,C0692,J01,Career Website,2026-08-20,97,2026-08-25,,,Not Offered,,Rejected at Screening
+A0237,C0237,J05,LinkedIn,2026-08-30,58,2026-09-05,,,Not Offered,,Rejected at Screening
+A0247,C0247,J02, referral ,2026-08-04,42,2026-08-05,,,Not Offered,,Rejected at Screening
+A0100,C0100,J02,LinkedIn,2026-09-27,63,2026-10-03,2026-10-13,,Not Offered,,Rejected at Interview
+A0147,C0147,J05,Career Website,2026-10-08,71,2026-10-13,2026-10-18,,Not Offered,,Rejected at Interview
+A0332,C0332,J07,Campus,2026-09-01,42,2026-09-03,,,Not Offered,,Rejected at Screening
+A0082,C0082,J03,Career Website,2026-10-17,78,2026-10-21,,,Not Offered,,Rejected at Screening
+A0378,C0378,J03,Campus,2026-07-19,,,,,Not Offered,,Application Pending
+A0594,C0594,J03,Job Board,2026-10-19,85,2026-10-23,2026-10-29,,Not Offered,,Rejected at Interview
+A0121,C0121,J07,LinkedIn,2026-07-09,55,2026-07-15,2026-07-20,,Not Offered,,Rejected at Interview
+A0448,C0448,J03,Job Board,2026-08-12,72,2026-08-15,2026-08-18,,Not Offered,,Rejected at Interview
+A0792,C0792,J05,LinkedIn,2026-09-19,34,2026-09-23,2026-09-25,2026-10-02,Accepted,2026-10-23,Hired
+A0680,C0680,J04,LinkedIn,2026-10-21,88,2026-10-23,,,Not Offered,,Rejected at Screening
+A0782,C0782,J03,LinkedIn,2026-09-17,83,2026-09-19,2026-09-24,,Not Offered,,Rejected at Interview
+A0132,C0132,J03,Job Board,2026-10-04,68,2026-10-05,2026-10-10,,Not Offered,,Rejected at Interview
+A0380,C0380,J05,Career Website,2026-09-14,97,2026-09-15,,,Not Offered,,Rejected at Screening
+A0109,C0109,J01,Campus,2026-10-25,39,2026-10-29,,,Not Offered,,Rejected at Screening
+A0169,C0169,J04,LinkedIn,2026-10-08,69,2026-10-11,,,Not Offered,,Rejected at Screening
+A0118,C0118,J03,Career Website,2026-08-28,26,2026-09-03,,,Not Offered,,Rejected at Screening
+A0708,C0708,J01,LinkedIn,2026-08-24,75,2026-08-26,,,Not Offered,,Rejected at Screening
+A0084,C0084,J05,Referral,2026-10-26,93,2026-10-30,,,Not Offered,,Rejected at Screening
+A0138,C0138,J05,Campus,2026-08-23,44,2026-08-27,,,Not Offered,,Rejected at Screening
+A0760,C0760,J05,Career Website,2026-10-18,68,2026-10-19,,,Not Offered,,Rejected at Screening
+A0375,C0375,J05,LinkedIn,2026-08-17,88,2026-08-19,2026-08-24,2026-08-28,Accepted,2026-09-18,Hired
+A0359,C0359,J04,Campus,2026-08-16,65,2026-08-18,,,Not Offered,,Rejected at Screening
+A0742,C0742,J01,LinkedIn,2026-08-21,85,2026-08-24,,,Not Offered,,Rejected at Screening
+A0502,C0502,J06,Job Board,2026-10-15,53,2026-10-21,,,Not Offered,,Rejected at Screening
+A0275,C0275,J03,LinkedIn,2026-09-10,47,2026-09-16,,,Not Offered,,Rejected at Screening
+A0513,C0513,J08,LinkedIn,2026-10-07,,,,,Not Offered,,Application Pending
+A0596,C0596,J05,Referral,2026-09-06,93,2026-09-09,2026-09-14,,Not Offered,,Rejected at Interview
+A0323,C0323,J01,LinkedIn,2026-09-29,39,2026-09-30,,,Not Offered,,Rejected at Screening
+A0080,C0080,J04,Job Board,2026-08-18,75,2026-08-24,,,Not Offered,,Rejected at Screening
+A0747,C0747,J03,Referral,2026-07-24,,,,,Not Offered,,Application Pending
+A0283,C0283,J03,LinkedIn,2026-09-04,88,2026-09-08,,,Not Offered,,Rejected at Screening
+A0398,C0398,J06,Job Board,2026-09-02,94,2026-09-05,2026-09-07,2026-09-09,Accepted,2026-09-28,Hired
+A0318,C0318,J03,LinkedIn,2026-08-03,53,2026-08-08,,,Not Offered,,Rejected at Screening
+A0170,C0170,J06,LinkedIn,2026-07-19,57,2026-07-21,2026-07-24,2026-07-31,Accepted,2026-08-18,Hired
+A0645,C0645,J03,Campus,2026-07-12,39,2026-07-18,2026-07-23,2026-07-28,Accepted,2026-08-10,Hired
+A0740,C0740,J04,Job Board,2026-10-16,88,2026-10-20,2026-10-29,,Not Offered,,Rejected at Interview
+A0461,C0461,J04,LinkedIn,2026-07-14,27,2026-07-15,,,Not Offered,,Rejected at Screening
+A0306,C0306,J04,Campus,2026-08-01,98,2026-08-06,2026-08-10,2026-08-13,Accepted,2026-08-19,Hired
+A0635,C0635,J01,LinkedIn,2026-10-22,99,2026-10-24,,,Not Offered,,Rejected at Screening
+A0405,C0405,J08,Career Website,2026-10-07,97,2026-10-08,2026-10-13,,Not Offered,,Rejected at Interview
+A0025,C0025,J05,Campus,2026-07-13,32,2026-07-17,,,Not Offered,,Rejected at Screening
+A0098,C0098,J06,Referral,2026-09-23,50,2026-09-27,2026-10-01,,Not Offered,,Rejected at Interview
+A0644,C0644,J04,Campus,2026-09-06,56,2026-09-08,,,Not Offered,,Rejected at Screening
+A0399,C0399,J01,Job Board,2026-07-26,41,2026-07-29,,,Not Offered,,Rejected at Screening
+A0229,C0229,J03,Campus,2026-07-28,,,,,Not Offered,,Application Pending
+A0339,C0339,J03,Job Board,2026-09-19,79,2026-09-21,,,Not Offered,,Rejected at Screening
+A0762,C0762,J05,Career Website,2026-07-11,81,2026-07-17,2026-07-19,,Not Offered,,Rejected at Interview
+A0571,C0571,J02,LinkedIn,2026-08-21,68,2026-08-22,2026-08-29,2026-09-03,Accepted,2026-09-13,Hired
+A0190,C0190,J02,Job Board,2026-07-19,80,2026-07-20,2026-07-29,,Not Offered,,Rejected at Interview
+A0731,C0731,J04,Job Board,2026-07-15,99,2026-07-19,2026-07-29,,Not Offered,,Rejected at Interview
+A0647,C0647,J01,LinkedIn,2026-10-30,,,,,Not Offered,,Application Pending
+A0094,C0094,J01,Referral,2026-08-08,35,2026-08-10,,,Not Offered,,Rejected at Screening
+A0215,C0215,J02,Career Website,2026-08-16,95,2026-08-21,,,Not Offered,,Rejected at Screening
+A0033,C0033,J01,Job Board,2026-08-21,40,2026-08-26,,,Not Offered,,Rejected at Screening
+A0012,C0012,J03,LinkedIn,2026-07-18,90,2026-07-22,2026-07-25,2026-07-27,Declined,,Offer Declined
+A0294,C0294,J01,Career Website,2026-08-18,,,,,Not Offered,,Application Pending
+A0432,C0432,J02,LinkedIn,2026-07-05,83,2026-07-06,,,Not Offered,,Rejected at Screening
+A0719,C0719,J07,Referral,2026-07-01,43,2026-07-07,,,Not Offered,,Rejected at Screening
+A0446,C0446,J02,LinkedIn,2026-07-17,58,2026-07-23,,,Not Offered,,Rejected at Screening
+A0610,C0610,J05,Referral,2026-07-16,57,2026-07-20,2026-07-22,,Not Offered,,Rejected at Interview
+A0282,C0282,J05,Job Board,2026-08-20,55,2026-08-25,2026-09-03,,Not Offered,,Rejected at Interview
+A0274,C0274,J06,Job Board,2026-07-31,63,2026-08-02,,,Not Offered,,Rejected at Screening
+A0341,C0341,J02,Referral,2026-10-30,90,2026-11-05,2026-11-13,,Not Offered,,Rejected at Interview
+A0500,C0500,J05,Job Board,2026-07-07,73,2026-07-11,,,Not Offered,,Rejected at Screening
+A0368,C0368,J01,Job Board,2026-08-04,92,2026-08-05,,,Not Offered,,Rejected at Screening
+A0755,C0755,J04,LinkedIn,2026-08-26,,,,,Not Offered,,Application Pending
+A0659,C0659,J03,Referral,2026-07-27,42,2026-08-01,,,Not Offered,,Rejected at Screening
+A0393,C0393,J04,LinkedIn,2026-10-12,60,2026-10-13,2026-10-20,,Not Offered,,Rejected at Interview
+A0522,C0522,J04,LinkedIn,2026-07-27,69,2026-07-29,,,Not Offered,,Rejected at Screening
+A0676,C0676,J01,LinkedIn,2026-08-27,71,2026-08-28,2026-09-07,,Not Offered,,Rejected at Interview
+A0029,C0029,J07,Job Board,2026-07-22,73,2026-07-23,2026-08-01,2026-08-07,Pending,,Offer Pending
+A0260,C0260,J05,Referral,2026-08-23,95,2026-08-27,,,Not Offered,,Rejected at Screening
+A0081,C0081,J06,LinkedIn,2026-09-28,63,2026-10-04,2026-10-06,2026-10-10,Accepted,2026-10-16,Hired
+A0327,C0327,J06,Career Website,2026-08-16,66,2026-08-18,2026-08-27,,Not Offered,,Rejected at Interview
+A0603,C0603,J04,LinkedIn,2026-09-18,87,2026-09-20,2026-09-30,2026-10-01,Accepted,2026-10-09,Hired
+A0001,C0001,J05, linkedin ,2026-08-05,56,2026-08-07,2026-08-17,2026-08-21,Accepted,2026-08-27,Hired
+A0656,C0656,J02,LinkedIn,2026-08-02,74,2026-08-03,,,Not Offered,,Rejected at Screening
+A0250,C0250,J07,Career Website,2026-07-26,61,2026-07-29,2026-08-01,,Not Offered,,Rejected at Interview
+A0668,C0668,J07,Campus,2026-10-19,87,2026-10-25,2026-10-30,,Not Offered,,Rejected at Interview
+A0376,C0376,J03,Job Board,2026-10-21,,,,,Not Offered,,Application Pending
+A0313,C0313,J02,Job Board,2026-10-13,77,2026-10-19,,,Not Offered,,Rejected at Screening
+A0536,C0536,J03,LinkedIn,2026-07-27,91,2026-07-30,,,Not Offered,,Rejected at Screening
+A0754,C0754,J04,LinkedIn,2026-09-01,38,2026-09-03,,,Not Offered,,Rejected at Screening
+A0085,C0085,J04,Career Website,2026-08-01,36,2026-08-04,2026-08-13,,Not Offered,,Rejected at Interview
+A0414,C0414,J03,LinkedIn,2026-07-27,46,2026-08-02,2026-08-05,2026-08-09,Accepted,2026-08-21,Hired
+A0625,C0625,J01,Campus,2026-07-27,87,2026-07-28,,,Not Offered,,Rejected at Screening
+A0677,C0677,J01,Referral,2026-07-06,46,2026-07-09,,,Not Offered,,Rejected at Screening
+A0019,C0019,J08,Career Website,2026-07-17,41,2026-07-23,,,Not Offered,,Rejected at Screening
+A0236,C0236,J03,Referral,2026-08-23,99,2026-08-26,,,Not Offered,,Rejected at Screening
+A0529,C0529,J01,LinkedIn,2026-10-14,42,2026-10-19,,,Not Offered,,Rejected at Screening
+A0528,C0528,J03,Career Website,2026-08-09,87,2026-08-14,,,Not Offered,,Rejected at Screening
+A0162,C0162,J03,LinkedIn,2026-09-04,39,2026-09-07,2026-09-16,,Not Offered,,Rejected at Interview
+A0231,C0231,J03,Job Board,2026-10-02,71,2026-10-06,2026-10-16,2026-10-21,Accepted,2026-11-06,Hired
+A0197,C0197,J04,LinkedIn,2026-09-24,35,2026-09-29,2026-10-09,,Not Offered,,Rejected at Interview
+A0665,C0665,J04,Referral,2026-07-30,28,2026-08-02,,,Not Offered,,Rejected at Screening
+A0485,C0485,J01,Career Website,2026-09-20,62,2026-09-25,,,Not Offered,,Rejected at Screening
+A0481,C0481,J05,LinkedIn,2026-08-21,77,2026-08-22,2026-08-25,,Not Offered,,Rejected at Interview
+A0489,C0489,J03,Campus,2026-07-01,,,,,Not Offered,,Application Pending
+A0564,C0564,J02,LinkedIn,2026-07-21,36,2026-07-24,2026-08-01,2026-08-03,Accepted,2026-08-09,Hired
+A0277,C0277,J03,Job Board,2026-08-08,43,2026-08-12,,,Not Offered,,Rejected at Screening
+A0770,C0770,J04,Career Website,2026-10-27,99,2026-10-28,,,Not Offered,,Rejected at Screening
+A0724,C0724,J02,Job Board,2026-08-20,65,2026-08-26,2026-09-05,2026-09-07,Accepted,2026-09-17,Hired
+A0134,C0134,J03,Referral,2026-09-25,58,2026-09-30,,,Not Offered,,Rejected at Screening
+A0419,C0419,J03,Job Board,2026-10-11,98,2026-10-17,2026-10-26,2026-10-28,Pending,,Offer Pending
+A0651,C0651,J01,Referral,2026-07-02,33,2026-07-06,,,Not Offered,,Rejected at Screening
+A0315,C0315,J03,Career Website,2026-09-03,,,,,Not Offered,,Application Pending
+A0704,C0704,J04,LinkedIn,2026-08-29,30,2026-08-30,,,Not Offered,,Rejected at Screening
+A0104,C0104,J03,Job Board,2026-08-06,,,,,Not Offered,,Application Pending
+A0703,C0703,J03,Job Board,2026-07-15,25,2026-07-18,,,Not Offered,,Rejected at Screening
+A0451,C0451,J08,LinkedIn,2026-10-19,48,2026-10-20,,,Not Offered,,Rejected at Screening
+A0395,C0395,J06,Job Board,2026-10-06,53,2026-10-11,,,Not Offered,,Rejected at Screening
+A0490,C0490,J08,Job Board,2026-08-31,90,2026-09-02,2026-09-06,2026-09-12,Accepted,2026-09-26,Hired
+A0465,C0465,J06,Job Board,2026-07-26,70,2026-08-01,2026-08-11,,Not Offered,,Rejected at Interview
+A0156,C0156,J08,Career Website,2026-10-26,31,2026-10-29,2026-11-08,2026-11-14,Accepted,2026-11-21,Hired
+A0750,C0750,J05,Job Board,2026-07-16,36,2026-07-21,,,Not Offered,,Rejected at Screening
+A0384,C0384,J02,Job Board,2026-07-19,36,2026-07-25,2026-08-04,2026-08-07,Accepted,2026-08-16,Hired
+A0196,C0196,J01,Job Board,2026-09-02,93,2026-09-03,2026-09-07,2026-09-08,Accepted,2026-09-19,Hired
+A0509,C0509,J08,LinkedIn,2026-09-24,69,2026-09-28,,,Not Offered,,Rejected at Screening
+A0542,C0542,J04,Referral,2026-08-22,,,,,Not Offered,,Application Pending
+A0334,C0334,J02,LinkedIn,2026-07-29,93,2026-08-01,2026-08-10,,Not Offered,,Rejected at Interview
+A0437,C0437,J06,Job Board,2026-07-02,85,2026-07-04,2026-07-06,2026-07-11,Declined,,Offer Declined
+A0601,C0601,J06,Referral,2026-09-27,59,2026-09-30,,,Not Offered,,Rejected at Screening
+A0421,C0421,J04,Job Board,2026-08-03,65,2026-08-09,2026-08-17,,Not Offered,,Rejected at Interview
+A0016,C0016,J03,LinkedIn,2026-08-17,45,2026-08-22,,,Not Offered,,Rejected at Screening
+A0585,C0585,J08,LinkedIn,2026-09-12,93,2026-09-14,2026-09-21,,Not Offered,,Rejected at Interview
+A0119,C0119,J08,LinkedIn,2026-10-09,58,2026-10-12,2026-10-15,,Not Offered,,Rejected at Interview
+A0255,C0255,J05,Job Board,2026-07-02,68,2026-07-05,,,Not Offered,,Rejected at Screening
+A0590,C0590,J05,Career Website,2026-08-27,77,2026-08-29,2026-09-03,,Not Offered,,Rejected at Interview
+A0129,C0129,J04,Job Board,2026-09-21,30,2026-09-24,2026-10-01,,Not Offered,,Rejected at Interview
+A0337,C0337,J02,Job Board,2026-07-05,82,2026-07-08,,,Not Offered,,Rejected at Screening
+A0482,C0482,J08,Referral,2026-10-22,90,2026-10-27,,,Not Offered,,Rejected at Screening
+A0768,C0768,J06,LinkedIn,2026-09-15,53,2026-09-16,2026-09-24,2026-09-30,Accepted,2026-10-08,Hired
+A0076,C0076,J01,Campus,2026-07-29,,,,,Not Offered,,Application Pending
+A0333,C0333,J03,Career Website,2026-09-26,87,2026-09-30,2026-10-04,2026-10-05,Declined,,Offer Declined
+A0262,C0262,J01,Referral,2026-07-08,95,2026-07-13,2026-07-17,2026-07-22,Accepted,2026-08-01,Hired
+A0249,C0249,J01,Job Board,2026-07-01,95,2026-07-03,,,Not Offered,,Rejected at Screening
+A0208,C0208,J01,Referral,2026-08-21,71,2026-08-26,,,Not Offered,,Rejected at Screening
+A0462,C0462,J03,Referral,2026-08-30,44,2026-09-01,,,Not Offered,,Rejected at Screening
+A0567,C0567,J04,Career Website,2026-08-13,39,2026-08-18,,,Not Offered,,Rejected at Screening
+A0183,C0183,J02,LinkedIn,2026-07-10,62,2026-07-11,,,Not Offered,,Rejected at Screening
+A0615,C0615,J06,Job Board,2026-10-12,81,2026-10-18,,,Not Offered,,Rejected at Screening
+A0140,C0140,J08,Job Board,2026-07-13,72,2026-07-18,,,Not Offered,,Rejected at Screening
+A0477,C0477,J05,Referral,2026-08-25,56,2026-08-29,,,Not Offered,,Rejected at Screening
+A0298,C0298,J07,Career Website,2026-07-27,43,2026-08-02,,,Not Offered,,Rejected at Screening
+A0450,C0450,J07,Career Website,2026-08-08,77,2026-08-09,2026-08-14,2026-08-19,Declined,,Offer Declined
+A0256,C0256,J01,Job Board,2026-10-23,76,2026-10-27,2026-10-30,2026-11-01,Accepted,2026-11-12,Hired
+A0406,C0406,J01,Career Website,2026-08-12,34,2026-08-14,2026-08-17,,Not Offered,,Rejected at Interview
+A0523,C0523,J03,LinkedIn,2026-07-29,57,2026-07-31,,,Not Offered,,Rejected at Screening
+A0063,C0063,J05,Career Website,2026-09-10,56,2026-09-11,,,Not Offered,,Rejected at Screening
+A0207,C0207,J05,Job Board,2026-09-17,80,2026-09-20,,,Not Offered,,Rejected at Screening
+A0305,C0305,J03,Career Website,2026-08-07,77,2026-08-11,,,Not Offered,,Rejected at Screening
+A0459,C0459,J03,LinkedIn,2026-10-02,41,2026-10-04,,,Not Offered,,Rejected at Screening
+A0174,C0174,J01,Job Board,2026-09-12,49,2026-09-15,,,Not Offered,,Rejected at Screening
+A0102,C0102,J05,LinkedIn,2026-07-06,47,2026-07-10,2026-07-16,2026-07-21,Accepted,2026-08-09,Hired
+A0753,C0753,J02,Job Board,2026-07-23,81,2026-07-24,,,Not Offered,,Rejected at Screening
+A0717,C0717,J01,Career Website,2026-08-09,76,2026-08-10,,,Not Offered,,Rejected at Screening
+A0087,C0087,J02,LinkedIn,2026-10-30,49,2026-10-31,2026-11-10,,Not Offered,,Rejected at Interview
+A0053,C0053,J05,Job Board,2026-09-24,50,2026-09-27,,,Not Offered,,Rejected at Screening
+A0709,C0709,J04,Job Board,2026-08-27,70,2026-08-30,2026-09-09,2026-09-16,Declined,,Offer Declined
+A0206,C0206,J02, linkedin ,2026-07-14,35,2026-07-17,2026-07-25,2026-07-29,Accepted,2026-08-03,Hired
+A0519,C0519,J02,Campus,2026-08-18,,,,,Not Offered,,Application Pending
+A0074,C0074,J05,LinkedIn,2026-08-29,48,2026-08-30,2026-09-08,2026-09-15,Declined,,Offer Declined
+A0062,C0062,J07,Job Board,2026-10-22,38,2026-10-26,,,Not Offered,,Rejected at Screening
+A0609,C0609,J08,Career Website,2026-09-26,64,2026-09-29,,,Not Offered,,Rejected at Screening
+A0701,C0701,J01,Career Website,2026-08-31,92,2026-09-03,2026-09-06,,Not Offered,,Rejected at Interview
+A0479,C0479,J07,LinkedIn,2026-09-01,66,2026-09-03,2026-09-13,2026-09-19,Accepted,2026-09-30,Hired
+A0268,C0268,J03,LinkedIn,2026-07-29,25,2026-07-30,,,Not Offered,,Rejected at Screening
+A0225,C0225,J03,LinkedIn,2026-10-19,65,2026-10-25,2026-11-02,2026-11-05,Accepted,2026-11-12,Hired
+A0203,C0203,J07,LinkedIn,2026-09-22,67,2026-09-25,2026-10-03,,Not Offered,,Rejected at Interview
+A0054,C0054,J07,Referral,2026-09-23,40,2026-09-29,,,Not Offered,,Rejected at Screening
+A0411,C0411,J05, career website ,2026-09-22,46,2026-09-27,2026-09-30,2026-10-02,Accepted,2026-10-23,Hired
+A0252,C0252,J08,LinkedIn,2026-10-16,75,2026-10-20,,,Not Offered,,Rejected at Screening
+A0346,C0346,J06,Career Website,2026-08-11,61,2026-08-14,2026-08-23,,Not Offered,,Rejected at Interview
+A0624,C0624,J06,Referral,2026-09-06,57,2026-09-07,,,Not Offered,,Rejected at Screening
+A0092,C0092,J01,LinkedIn,2026-07-07,95,2026-07-10,2026-07-19,2026-07-20,Accepted,2026-08-08,Hired
+A0737,C0737,J02,LinkedIn,2026-08-05,,,,,Not Offered,,Application Pending
+A0348,C0348,J01,Job Board,2026-08-26,83,2026-08-27,2026-08-31,,Not Offered,,Rejected at Interview
+A0417,C0417,J01,Career Website,2026-09-08,77,2026-09-13,2026-09-21,,Not Offered,,Rejected at Interview
+A0733,C0733,J05,Campus,2026-07-10,94,2026-07-15,2026-07-22,,Not Offered,,Rejected at Interview
+A0673,C0673,J03,Job Board,2026-08-29,46,2026-09-02,,,Not Offered,,Rejected at Screening
+A0220,C0220,J07,Job Board,2026-08-02,50,2026-08-08,2026-08-14,,Not Offered,,Rejected at Interview
+A0718,C0718,J04,Job Board,2026-08-11,88,2026-08-17,2026-08-21,,Not Offered,,Rejected at Interview
+A0712,C0712,J07,Career Website,2026-09-28,67,2026-10-01,2026-10-10,2026-10-14,Accepted,2026-10-23,Hired
+A0587,C0587,J08,Job Board,2026-09-20,68,2026-09-24,,,Not Offered,,Rejected at Screening
+A0700,C0700,J06,Job Board,2026-08-26,89,2026-08-27,,,Not Offered,,Rejected at Screening
+A0678,C0678,J01,Job Board,2026-07-23,31,2026-07-27,,,Not Offered,,Rejected at Screening
+A0786,C0786,J08,Referral,2026-10-16,,,,,Not Offered,,Application Pending
+A0715,C0715,J03,Referral,2026-09-09,45,2026-09-13,2026-09-21,,Not Offered,,Rejected at Interview
+A0377,C0377,J05,Job Board,2026-10-02,64,2026-10-03,,,Not Offered,,Rejected at Screening
+A0597,C0597,J03,Career Website,2026-08-03,,,,,Not Offered,,Application Pending
+A0234,C0234,J06,Career Website,2026-07-20,90,2026-07-22,2026-07-26,2026-07-31,Declined,,Offer Declined
+A0146,C0146,J06,LinkedIn,2026-08-11,27,2026-08-13,2026-08-21,,Not Offered,,Rejected at Interview
+A0198,C0198,J06,Career Website,2026-07-03,,,,,Not Offered,,Application Pending
+A0572,C0572,J03,LinkedIn,2026-10-03,55,2026-10-06,2026-10-11,,Not Offered,,Rejected at Interview
+A0253,C0253,J07,LinkedIn,2026-07-05,26,2026-07-08,2026-07-15,2026-07-21,Accepted,2026-08-09,Hired
+A0566,C0566,J02,Referral,2026-07-25,83,2026-07-29,2026-08-06,,Not Offered,,Rejected at Interview
+A0744,C0744,J08,Referral,2026-07-06,37,2026-07-11,,,Not Offered,,Rejected at Screening
+A0021,C0021,J05,Career Website,2026-09-24,72,2026-09-28,2026-10-03,2026-10-06,Accepted,2026-10-27,Hired
+A0563,C0563,J03,Job Board,2026-09-17,,,,,Not Offered,,Application Pending
+A0286,C0286,J03,Referral,2026-09-26,68,2026-09-29,2026-10-08,,Not Offered,,Rejected at Interview
+A0557,C0557,J07,Referral,2026-10-04,54,2026-10-08,,,Not Offered,,Rejected at Screening
+A0544,C0544,J04,Referral,2026-07-03,61,2026-07-04,,,Not Offered,,Rejected at Screening
+A0185,C0185,J06,LinkedIn,2026-08-26,30,2026-08-30,,,Not Offered,,Rejected at Screening
+A0433,C0433,J02,Job Board,2026-09-03,75,2026-09-09,,,Not Offered,,Rejected at Screening
+A0254,C0254,J07,LinkedIn,2026-09-03,84,2026-09-06,2026-09-10,,Not Offered,,Rejected at Interview
+A0070,C0070,J07,Referral,2026-08-31,25,2026-09-03,,,Not Offered,,Rejected at Screening
+A0739,C0739,J02, job board ,2026-09-01,48,2026-09-06,2026-09-09,,Not Offered,,Rejected at Interview
+A0684,C0684,J01,LinkedIn,2026-08-17,73,2026-08-18,,,Not Offered,,Rejected at Screening
+A0239,C0239,J06,Career Website,2026-10-14,56,2026-10-15,,,Not Offered,,Rejected at Screening
+A0463,C0463,J03,Referral,2026-09-23,91,2026-09-26,,,Not Offered,,Rejected at Screening
+A0161,C0161,J04,LinkedIn,2026-07-07,44,2026-07-09,2026-07-12,2026-07-18,Accepted,2026-08-05,Hired
+A0390,C0390,J02,Career Website,2026-07-20,29,2026-07-25,2026-07-31,,Not Offered,,Rejected at Interview
+A0006,C0006,J04,Job Board,2026-07-06,54,2026-07-09,,,Not Offered,,Rejected at Screening
+A0209,C0209,J08,LinkedIn,2026-09-16,81,2026-09-17,2026-09-24,2026-09-29,Accepted,2026-10-07,Hired
+A0501,C0501,J05,Campus,2026-07-07,26,2026-07-13,,,Not Offered,,Rejected at Screening
+A0264,C0264,J05,Career Website,2026-07-03,75,2026-07-06,,,Not Offered,,Rejected at Screening
+A0640,C0640,J03,LinkedIn,2026-09-08,97,2026-09-10,,,Not Offered,,Rejected at Screening
+A0495,C0495,J05,Job Board,2026-09-10,86,2026-09-15,,,Not Offered,,Rejected at Screening
+A0195,C0195,J04,Job Board,2026-09-06,79,2026-09-07,2026-09-10,2026-09-14,Accepted,2026-10-02,Hired
+A0182,C0182,J01,Career Website,2026-10-30,52,2026-11-02,,,Not Offered,,Rejected at Screening
+A0093,C0093,J03,Career Website,2026-07-07,57,2026-07-11,2026-07-20,2026-07-26,Accepted,2026-08-03,Hired
+A0696,C0696,J01,LinkedIn,2026-10-16,28,2026-10-19,,,Not Offered,,Rejected at Screening
+A0345,C0345,J05,Job Board,2026-10-17,33,2026-10-22,,,Not Offered,,Rejected at Screening
+A0689,C0689,J07,LinkedIn,2026-08-07,49,2026-08-08,,,Not Offered,,Rejected at Screening
+A0458,C0458,J03,Job Board,2026-08-15,49,2026-08-17,,,Not Offered,,Rejected at Screening
+A0302,C0302,J05,Referral,2026-07-11,62,2026-07-13,2026-07-17,2026-07-24,Accepted,2026-08-09,Hired
+A0358,C0358,J06,LinkedIn,2026-08-19,39,2026-08-21,,,Not Offered,,Rejected at Screening
+A0751,C0751,J07,Referral,2026-07-24,39,2026-07-30,2026-08-02,,Not Offered,,Rejected at Interview
+A0746,C0746,J02,Referral,2026-08-29,55,2026-09-04,,,Not Offered,,Rejected at Screening
+A0363,C0363,J08,LinkedIn,2026-08-11,75,2026-08-16,,,Not Offered,,Rejected at Screening
+A0586,C0586,J03,Job Board,2026-10-22,35,2026-10-26,,,Not Offered,,Rejected at Screening
+A0110,C0110,J01,Campus,2026-08-07,90,2026-08-13,,,Not Offered,,Rejected at Screening
+A0436,C0436,J05,Referral,2026-08-04,,,,,Not Offered,,Application Pending
+A0517,C0517,J03,LinkedIn,2026-09-25,,,,,Not Offered,,Application Pending
+A0607,C0607,J02,Job Board,2026-10-13,73,2026-10-14,,,Not Offered,,Rejected at Screening
+A0276,C0276,J01,Career Website,2026-09-21,73,2026-09-26,2026-09-30,2026-10-02,Declined,,Offer Declined
+A0569,C0569,J06,Campus,2026-08-28,83,2026-09-02,2026-09-08,2026-09-14,Declined,,Offer Declined
+A0088,C0088,J05,Referral,2026-09-01,82,2026-09-02,2026-09-07,2026-09-12,Accepted,2026-10-03,Hired
+A0145,C0145,J06,LinkedIn,2026-10-19,,,,,Not Offered,,Application Pending
+A0545,C0545,J03,Career Website,2026-07-29,77,2026-08-03,,,Not Offered,,Rejected at Screening
+A0367,C0367,J02,Career Website,2026-10-04,59,2026-10-10,,,Not Offered,,Rejected at Screening
+A0112,C0112,J05,LinkedIn,2026-07-09,60,2026-07-13,,,Not Offered,,Rejected at Screening
+A0271,C0271,J01,LinkedIn,2026-07-13,29,2026-07-17,,,Not Offered,,Rejected at Screening
+A0008,C0008,J05,LinkedIn,2026-09-20,46,2026-09-25,2026-10-03,2026-10-09,Accepted,2026-10-20,Hired
+A0583,C0583,J04,Career Website,2026-09-27,45,2026-09-28,2026-10-01,,Not Offered,,Rejected at Interview
+A0449,C0449,J07,Referral,2026-10-29,34,2026-11-02,,,Not Offered,,Rejected at Screening
+A0705,C0705,J03,Referral,2026-08-09,51,2026-08-12,2026-08-22,2026-08-26,Accepted,2026-09-07,Hired
+A0051,C0051,J01,Referral,2026-08-14,65,2026-08-18,2026-08-26,,Not Offered,,Rejected at Interview
+A0035,C0035,J03,Campus,2026-10-28,34,2026-10-29,,,Not Offered,,Rejected at Screening
+A0653,C0653,J02,Career Website,2026-09-29,37,2026-10-02,,,Not Offered,,Rejected at Screening
+A0259,C0259,J07,Job Board,2026-09-27,40,2026-10-03,2026-10-08,2026-10-10,Accepted,2026-10-28,Hired
+A0124,C0124,J03, referral ,2026-07-30,84,2026-08-05,2026-08-07,,Not Offered,,Rejected at Interview
+A0771,C0771,J05,Career Website,2026-07-21,27,2026-07-25,2026-07-28,,Not Offered,,Rejected at Interview
+A0374,C0374,J01,Career Website,2026-08-06,64,2026-08-09,2026-08-16,2026-08-21,Declined,,Offer Declined
+A0400,C0400,J07,Career Website,2026-07-03,43,2026-07-08,2026-07-11,,Not Offered,,Rejected at Interview
+A0257,C0257,J01,Career Website,2026-08-27,59,2026-08-30,,,Not Offered,,Rejected at Screening
+A0658,C0658,J05,Job Board,2026-09-26,54,2026-09-30,2026-10-06,,Not Offered,,Rejected at Interview
+A0083,C0083,J05, job board ,2026-09-29,44,2026-10-03,,,Not Offered,,Rejected at Screening
+A0181,C0181,J05,Referral,2026-09-06,36,2026-09-12,,,Not Offered,,Rejected at Screening
+A0179,C0179,J07,Career Website,2026-09-22,75,2026-09-24,,,Not Offered,,Rejected at Screening
+A0559,C0559,J01,Career Website,2026-09-20,25,2026-09-21,,,Not Offered,,Rejected at Screening
+A0530,C0530,J04,Job Board,2026-10-23,27,2026-10-28,,,Not Offered,,Rejected at Screening
+A0577,C0577,J03,LinkedIn,2026-09-05,83,2026-09-08,2026-09-13,2026-09-14,Accepted,2026-09-26,Hired
+A0434,C0434,J02,Career Website,2026-08-27,47,2026-08-31,2026-09-04,,Not Offered,,Rejected at Interview
+A0075,C0075,J02,Campus,2026-08-23,57,2026-08-24,,,Not Offered,,Rejected at Screening
+A0047,C0047,J05,Career Website,2026-10-28,77,2026-11-03,,,Not Offered,,Rejected at Screening
+A0511,C0511,J03,Referral,2026-08-06,28,2026-08-11,,,Not Offered,,Rejected at Screening
+A0664,C0664,J05,Job Board,2026-07-20,49,2026-07-21,2026-07-27,,Not Offered,,Rejected at Interview
+A0629,C0629,J04,Referral,2026-09-28,79,2026-09-29,2026-10-07,,Not Offered,,Rejected at Interview
+A0686,C0686,J05,Referral,2026-07-14,98,2026-07-20,2026-07-23,,Not Offered,,Rejected at Interview
+A0103,C0103,J08,Career Website,2026-08-22,67,2026-08-25,,,Not Offered,,Rejected at Screening
+A0008,C0008,J05,LinkedIn,2026-09-20,46,2026-09-25,2026-10-03,2026-10-09,Accepted,2026-10-20,Hired
+A0106,C0106,J01,Career Website,2026-09-18,88,2026-09-24,2026-09-30,,Not Offered,,Rejected at Interview
+A0548,C0548,J03,Career Website,2026-07-20,37,2026-07-22,,,Not Offered,,Rejected at Screening
+A0064,C0064,J05,Campus,2026-09-15,65,2026-09-19,,,Not Offered,,Rejected at Screening
+A0401,C0401,J07,Campus,2026-08-17,75,2026-08-22,2026-08-26,,Not Offered,,Rejected at Interview
+A0713,C0713,J02,Career Website,2026-09-12,41,2026-09-17,,,Not Offered,,Rejected at Screening
+A0387,C0387,J02,Job Board,2026-07-03,33,2026-07-05,,,Not Offered,,Rejected at Screening
+A0006,C0006,J04,Job Board,2026-07-06,54,2026-07-09,,,Not Offered,,Rejected at Screening
+A0342,C0342,J08,Job Board,2026-07-17,41,2026-07-19,2026-07-24,,Not Offered,,Rejected at Interview
+A0155,C0155,J06,Referral,2026-09-14,96,2026-09-19,2026-09-26,,Not Offered,,Rejected at Interview
+A0034,C0034,J04,Career Website,2026-09-13,97,2026-09-18,2026-09-25,2026-09-29,Accepted,2026-10-12,Hired
+A0793,C0793,J04,LinkedIn,2026-09-26,35,2026-10-01,,,Not Offered,,Rejected at Screening
+A0741,C0741,J01,Referral,2026-10-16,69,2026-10-17,,,Not Offered,,Rejected at Screening
+A0466,C0466,J02,Campus,2026-08-12,,,,,Not Offered,,Application Pending
+A0508,C0508,J03,LinkedIn,2026-10-05,92,2026-10-09,,,Not Offered,,Rejected at Screening
+A0241,C0241,J05,LinkedIn,2026-07-18,91,2026-07-20,,,Not Offered,,Rejected at Screening
+A0031,C0031,J04,Job Board,2026-07-08,31,2026-07-13,,,Not Offered,,Rejected at Screening
+A0304,C0304,J03,LinkedIn,2026-07-12,70,2026-07-17,,,Not Offered,,Rejected at Screening
+A0263,C0263,J05,Career Website,2026-10-24,90,2026-10-28,2026-11-07,2026-11-12,Accepted,2026-11-30,Hired
+A0338,C0338,J03,Campus,2026-10-08,55,2026-10-10,,,Not Offered,,Rejected at Screening
+A0407,C0407,J05,Job Board,2026-08-12,82,2026-08-13,2026-08-16,2026-08-23,Accepted,2026-08-27,Hired
+A0017,C0017,J07,Referral,2026-09-01,27,2026-09-02,,,Not Offered,,Rejected at Screening
+A0056,C0056,J07,Referral,2026-08-08,76,2026-08-13,2026-08-18,,Not Offered,,Rejected at Interview
+A0101,C0101,J01,LinkedIn,2026-08-25,66,2026-08-30,2026-09-01,,Not Offered,,Rejected at Interview
+A0797,C0797,J03,LinkedIn,2026-08-17,69,2026-08-21,2026-08-24,,Not Offered,,Rejected at Interview
+A0646,C0646,J01,Career Website,2026-10-14,81,2026-10-19,2026-10-24,2026-10-27,Accepted,2026-11-02,Hired
+A0388,C0388,J01,Job Board,2026-10-15,,,,,Not Offered,,Application Pending
+A0248,C0248,J02,Referral,2026-09-06,53,2026-09-12,2026-09-19,,Not Offered,,Rejected at Interview
+A0397,C0397,J01,Job Board,2026-10-30,97,2026-11-04,,,Not Offered,,Rejected at Screening
+A0010,C0010,J03,LinkedIn,2026-10-25,97,2026-10-31,2026-11-08,,Not Offered,,Rejected at Interview
+A0040,C0040,J03,LinkedIn,2026-10-25,31,2026-10-26,,,Not Offered,,Rejected at Screening
+A0784,C0784,J03,LinkedIn,2026-08-13,53,2026-08-16,,,Not Offered,,Rejected at Screening
+A0402,C0402,J05,Career Website,2026-09-20,87,2026-09-26,,,Not Offered,,Rejected at Screening
+A0636,C0636,J01,Career Website,2026-10-26,52,2026-11-01,2026-11-10,2026-11-17,Declined,,Offer Declined
+A0652,C0652,J07,Career Website,2026-07-14,27,2026-07-17,,,Not Offered,,Rejected at Screening
+A0218,C0218,J05,Career Website,2026-10-21,95,2026-10-27,,,Not Offered,,Rejected at Screening
+A0041,C0041,J01,Career Website,2026-07-17,58,2026-07-19,,,Not Offered,,Rejected at Screening
+A0067,C0067,J02,Career Website,2026-10-23,94,2026-10-24,2026-10-28,,Not Offered,,Rejected at Interview
+A0108,C0108,J05,Job Board,2026-09-29,45,2026-10-02,,,Not Offered,,Rejected at Screening
+A0794,C0794,J01,Campus,2026-09-25,71,2026-09-26,2026-09-28,2026-09-30,Accepted,2026-10-06,Hired
+A0599,C0599,J03,LinkedIn,2026-08-25,62,2026-08-30,2026-09-06,2026-09-11,Accepted,2026-09-22,Hired
+A0005,C0005,J08,Career Website,2026-09-09,62,2026-09-15,,,Not Offered,,Rejected at Screening
+A0730,C0730,J05,LinkedIn,2026-10-27,94,2026-11-01,,,Not Offered,,Rejected at Screening
+A0073,C0073,J04,Job Board,2026-09-14,,,,,Not Offered,,Application Pending
+A0002,C0002,J02,Career Website,2026-07-04,96,2026-07-06,,,Not Offered,,Rejected at Screening
+A0439,C0439,J03,LinkedIn,2026-08-08,91,2026-08-13,2026-08-23,,Not Offered,,Rejected at Interview
+A0066,C0066,J06,LinkedIn,2026-10-08,91,2026-10-12,2026-10-15,,Not Offered,,Rejected at Interview
+A0114,C0114,J07,Career Website,2026-08-31,69,2026-09-03,2026-09-12,,Not Offered,,Rejected at Interview
+A0061,C0061,J02,Job Board,2026-09-02,76,2026-09-04,,,Not Offered,,Rejected at Screening
+A0418,C0418,J03,Career Website,2026-10-19,85,2026-10-24,2026-10-27,2026-11-03,Declined,,Offer Declined
+A0630,C0630,J05,Career Website,2026-09-15,81,2026-09-18,2026-09-25,,Not Offered,,Rejected at Interview
+A0015,C0015,J08,Job Board,2026-08-03,89,2026-08-05,2026-08-11,,Not Offered,,Rejected at Interview
+A0606,C0606,J03,Job Board,2026-10-30,43,2026-10-31,2026-11-10,,Not Offered,,Rejected at Interview
+A0177,C0177,J06,Referral,2026-07-09,67,2026-07-10,2026-07-16,,Not Offered,,Rejected at Interview
+A0351,C0351,J01,Career Website,2026-07-17,53,2026-07-22,2026-07-29,,Not Offered,,Rejected at Interview
+A0702,C0702,J08,Referral,2026-07-17,,,,,Not Offered,,Application Pending
+A0638,C0638,J01,LinkedIn,2026-10-07,67,2026-10-10,2026-10-13,,Not Offered,,Rejected at Interview
+A0546,C0546,J06,Referral,2026-09-04,58,2026-09-06,2026-09-15,,Not Offered,,Rejected at Interview
+A0320,C0320,J03,Career Website,2026-07-04,86,2026-07-05,,,Not Offered,,Rejected at Screening
+A0357,C0357,J05,Career Website,2026-09-05,90,2026-09-07,2026-09-09,,Not Offered,,Rejected at Interview
+A0492,C0492,J01,Career Website,2026-09-28,90,2026-10-01,2026-10-08,,Not Offered,,Rejected at Interview
+A0648,C0648,J05,LinkedIn,2026-08-27,85,2026-08-28,,,Not Offered,,Rejected at Screening
+A0135,C0135,J03,Referral,2026-08-30,28,2026-09-04,,,Not Offered,,Rejected at Screening
+A0694,C0694,J03,Referral,2026-10-23,93,2026-10-26,,,Not Offered,,Rejected at Screening
+A0556,C0556,J03,Career Website,2026-09-10,86,2026-09-13,2026-09-21,,Not Offered,,Rejected at Interview
+A0472,C0472,J02,Career Website,2026-08-28,59,2026-09-01,2026-09-09,,Not Offered,,Rejected at Interview
+A0787,C0787,J03,Job Board,2026-08-01,66,2026-08-05,,,Not Offered,,Rejected at Screening
+A0117,C0117,J05,LinkedIn,2026-07-05,41,2026-07-10,2026-07-13,,Not Offered,,Rejected at Interview
+A0193,C0193,J01,LinkedIn,2026-10-15,85,2026-10-21,,,Not Offered,,Rejected at Screening
+A0227,C0227,J03,Campus,2026-10-24,45,2026-10-27,,,Not Offered,,Rejected at Screening
+A0516,C0516,J04,Referral,2026-07-30,58,2026-08-03,,,Not Offered,,Rejected at Screening
+A0159,C0159,J03,Career Website,2026-07-01,48,2026-07-03,2026-07-07,,Not Offered,,Rejected at Interview
+A0224,C0224,J02,LinkedIn,2026-07-08,45,2026-07-12,,,Not Offered,,Rejected at Screening
+A0105,C0105,J01,LinkedIn,2026-07-15,76,2026-07-20,2026-07-30,,Not Offered,,Rejected at Interview
+A0604,C0604,J05,Job Board,2026-07-30,,,,,Not Offered,,Application Pending
+A0349,C0349,J03,Job Board,2026-10-21,60,2026-10-22,2026-10-29,,Not Offered,,Rejected at Interview
+A0788,C0788,J04,LinkedIn,2026-09-12,25,2026-09-16,2026-09-25,,Not Offered,,Rejected at Interview
+A0497,C0497,J01,LinkedIn,2026-09-24,32,2026-09-26,,,Not Offered,,Rejected at Screening
+A0655,C0655,J02,Career Website,2026-08-12,87,2026-08-16,2026-08-23,2026-08-26,Accepted,2026-09-15,Hired
+A0289,C0289,J06,Career Website,2026-10-16,54,2026-10-17,2026-10-27,,Not Offered,,Rejected at Interview
+A0531,C0531,J04,Job Board,2026-07-28,29,2026-08-02,,,Not Offered,,Rejected at Screening
+A0616,C0616,J03, linkedin ,2026-10-24,30,2026-10-28,,,Not Offered,,Rejected at Screening
+A0014,C0014,J01,Job Board,2026-10-05,59,2026-10-11,2026-10-15,,Not Offered,,Rejected at Interview
+A0758,C0758,J03,Job Board,2026-10-12,33,2026-10-17,,,Not Offered,,Rejected at Screening
+A0361,C0361,J01,LinkedIn,2026-07-06,32,2026-07-10,,,Not Offered,,Rejected at Screening
+A0099,C0099,J06,LinkedIn,2026-07-22,64,2026-07-27,,,Not Offered,,Rejected at Screening
+A0372,C0372,J04,Job Board,2026-10-03,78,2026-10-05,2026-10-12,2026-10-13,Accepted,2026-10-20,Hired
+A0278,C0278,J08,Referral,2026-07-18,74,2026-07-20,2026-07-23,,Not Offered,,Rejected at Interview
+A0723,C0723,J01,Job Board,2026-10-14,70,2026-10-15,,,Not Offered,,Rejected at Screening
+A0324,C0324,J05,LinkedIn,2026-10-03,56,2026-10-08,2026-10-18,,Not Offered,,Rejected at Interview
+A0331,C0331,J05,Campus,2026-09-10,46,2026-09-14,2026-09-23,,Not Offered,,Rejected at Interview
+A0172,C0172,J06,Referral,2026-08-15,89,2026-08-16,2026-08-18,2026-08-21,Accepted,2026-08-27,Hired
+A0097,C0097,J02,LinkedIn,2026-09-29,61,2026-10-05,2026-10-10,,Not Offered,,Rejected at Interview
+A0188,C0188,J03,Career Website,2026-07-21,50,2026-07-26,2026-08-04,,Not Offered,,Rejected at Interview
+A0199,C0199,J03,Career Website,2026-10-04,27,2026-10-07,2026-10-10,,Not Offered,,Rejected at Interview
+A0527,C0527,J05,LinkedIn,2026-08-16,42,2026-08-22,,,Not Offered,,Rejected at Screening
+A0079,C0079,J05,Job Board,2026-07-21,64,2026-07-22,,,Not Offered,,Rejected at Screening
+A0778,C0778,J06,LinkedIn,2026-10-03,31,2026-10-08,,,Not Offered,,Rejected at Screening
+A0796,C0796,J05,Job Board,2026-10-20,51,2026-10-26,2026-11-01,,Not Offered,,Rejected at Interview
+A0612,C0612,J06,Referral,2026-08-20,56,2026-08-21,,,Not Offered,,Rejected at Screening
+A0050,C0050,J03,LinkedIn,2026-10-21,58,2026-10-23,,,Not Offered,,Rejected at Screening
+A0365,C0365,J03,Job Board,2026-10-03,,,,,Not Offered,,Application Pending
+A0430,C0430,J03,Career Website,2026-09-05,72,2026-09-06,2026-09-12,,Not Offered,,Rejected at Interview
+A0790,C0790,J08,LinkedIn,2026-08-07,55,2026-08-13,2026-08-19,2026-08-23,Declined,,Offer Declined
+A0622,C0622,J06,LinkedIn,2026-08-06,66,2026-08-10,2026-08-20,,Not Offered,,Rejected at Interview
+A0055,C0055,J05,Career Website,2026-09-28,62,2026-10-03,2026-10-11,,Not Offered,,Rejected at Interview
+A0641,C0641,J01,Referral,2026-08-20,82,2026-08-25,2026-09-02,2026-09-06,Accepted,2026-09-20,Hired
+A0687,C0687,J05,Campus,2026-09-29,61,2026-10-03,2026-10-13,,Not Offered,,Rejected at Interview
+A0139,C0139,J04,Campus,2026-08-05,29,2026-08-11,,,Not Offered,,Rejected at Screening
+A0473,C0473,J06,LinkedIn,2026-09-28,32,2026-09-30,,,Not Offered,,Rejected at Screening
+A0716,C0716,J03,Job Board,2026-09-08,55,2026-09-10,2026-09-19,2026-09-24,Accepted,2026-10-15,Hired
+A0150,C0150,J03,Job Board,2026-08-11,43,2026-08-12,,,Not Offered,,Rejected at Screening
+A0060,C0060,J08,Referral,2026-10-07,34,2026-10-11,,,Not Offered,,Rejected at Screening
+A0734,C0734,J01,Career Website,2026-10-24,85,2026-10-29,2026-11-04,2026-11-05,Declined,,Offer Declined
+A0266,C0266,J01,Campus,2026-07-05,61,2026-07-09,2026-07-17,2026-07-21,Accepted,2026-08-06,Hired
+A0018,C0018,J06,Career Website,2026-07-08,55,2026-07-13,2026-07-22,,Not Offered,,Rejected at Interview
+A0670,C0670,J05,Referral,2026-09-06,29,2026-09-11,,,Not Offered,,Rejected at Screening
+A0383,C0383,J03,Career Website,2026-10-07,51,2026-10-11,2026-10-14,2026-10-21,Accepted,2026-10-26,Hired
+A0706,C0706,J01,LinkedIn,2026-07-02,96,2026-07-07,2026-07-17,2026-07-19,Pending,,Offer Pending
+A0488,C0488,J01,Referral,2026-09-25,40,2026-09-29,,,Not Offered,,Rejected at Screening
+A0265,C0265,J04,LinkedIn,2026-08-14,33,2026-08-19,,,Not Offered,,Rejected at Screening
+A0447,C0447,J02,Referral,2026-08-12,36,2026-08-14,,,Not Offered,,Rejected at Screening
+A0580,C0580,J02,LinkedIn,2026-08-04,55,2026-08-09,2026-08-13,,Not Offered,,Rejected at Interview
+A0493,C0493,J08, referral ,2026-07-26,51,2026-07-31,,,Not Offered,,Rejected at Screening
+A0371,C0371,J02,Career Website,2026-08-19,44,2026-08-21,,,Not Offered,,Rejected at Screening
+A0069,C0069,J06,Career Website,2026-10-07,,,,,Not Offered,,Application Pending
+A0505,C0505,J01,Career Website,2026-10-28,44,2026-10-29,2026-10-31,,Not Offered,,Rejected at Interview
+A0284,C0284,J03,Job Board,2026-10-26,51,2026-10-29,2026-11-03,,Not Offered,,Rejected at Interview
+A0123,C0123,J03,LinkedIn,2026-09-06,77,2026-09-11,2026-09-15,2026-09-22,Accepted,2026-10-03,Hired
+A0030,C0030,J08,Referral,2026-09-30,87,2026-10-02,2026-10-04,,Not Offered,,Rejected at Interview
+A0251,C0251,J02,Job Board,2026-10-17,29,2026-10-19,,,Not Offered,,Rejected at Screening
+A0504,C0504,J01,Campus,2026-10-03,90,2026-10-04,2026-10-14,2026-10-16,Accepted,2026-10-28,Hired
+A0184,C0184,J05,Career Website,2026-09-23,68,2026-09-28,2026-10-02,2026-10-08,Declined,,Offer Declined
+A0428,C0428,J06,Career Website,2026-08-05,87,2026-08-11,,,Not Offered,,Rejected at Screening
+A0295,C0295,J01,LinkedIn,2026-09-02,80,2026-09-08,2026-09-11,,Not Offered,,Rejected at Interview
+A0128,C0128,J06,Campus,2026-10-25,88,2026-10-28,2026-11-04,2026-11-06,Accepted,2026-11-14,Hired
+A0484,C0484,J04,Job Board,2026-08-16,82,2026-08-17,,,Not Offered,,Rejected at Screening
+A0308,C0308,J05,Career Website,2026-09-17,50,2026-09-21,2026-09-29,2026-10-04,Accepted,2026-10-18,Hired
+A0269,C0269,J05,Career Website,2026-08-18,54,2026-08-20,2026-08-25,,Not Offered,,Rejected at Interview
+A0748,C0748,J01,LinkedIn,2026-08-22,37,2026-08-27,,,Not Offered,,Rejected at Screening
+A0003,C0003,J03,Career Website,2026-08-05,25,2026-08-07,2026-08-11,2026-08-18,Accepted,2026-08-24,Hired
+A0028,C0028,J08,Job Board,2026-07-12,55,2026-07-14,,,Not Offered,,Rejected at Screening
+A0230,C0230,J02,Referral,2026-10-16,85,2026-10-19,,,Not Offered,,Rejected at Screening
+A0475,C0475,J07,Job Board,2026-10-23,41,2026-10-27,2026-11-04,,Not Offered,,Rejected at Interview
+A0573,C0573,J03,Job Board,2026-07-16,35,2026-07-22,,,Not Offered,,Rejected at Screening
+A0506,C0506,J04,Job Board,2026-08-08,87,2026-08-13,2026-08-20,,Not Offered,,Rejected at Interview
+A0774,C0774,J08,Referral,2026-10-09,63,2026-10-12,,,Not Offered,,Rejected at Screening
+A0600,C0600,J01,Job Board,2026-08-19,73,2026-08-21,2026-08-26,,Not Offered,,Rejected at Interview
+A0310,C0310,J02,Career Website,2026-08-20,65,2026-08-23,,,Not Offered,,Rejected at Screening
+A0044,C0044,J06,Job Board,2026-10-24,70,2026-10-26,,,Not Offered,,Rejected at Screening
+A0667,C0667,J07,Campus,2026-07-29,,,,,Not Offered,,Application Pending
+A0568,C0568,J06,Referral,2026-09-27,81,2026-10-01,,,Not Offered,,Rejected at Screening
+A0707,C0707,J06,Referral,2026-07-22,34,2026-07-25,2026-08-03,2026-08-04,Accepted,2026-08-09,Hired
+A0391,C0391,J07,Career Website,2026-07-12,60,2026-07-16,2026-07-26,2026-08-02,Accepted,2026-08-06,Hired
+A0191,C0191,J08,Career Website,2026-08-20,89,2026-08-23,,,Not Offered,,Rejected at Screening
+A0205,C0205,J03,Job Board,2026-10-02,79,2026-10-03,,,Not Offered,,Rejected at Screening
+A0141,C0141,J01,LinkedIn,2026-07-16,83,2026-07-17,,,Not Offered,,Rejected at Screening
+A0582,C0582,J07,Career Website,2026-10-01,65,2026-10-05,,,Not Offered,,Rejected at Screening
+A0474,C0474,J03,Referral,2026-08-26,48,2026-08-31,2026-09-02,,Not Offered,,Rejected at Interview
+A0570,C0570,J02,Job Board,2026-10-11,65,2026-10-15,2026-10-17,,Not Offered,,Rejected at Interview
+A0752,C0752,J07,LinkedIn,2026-08-24,66,2026-08-27,2026-08-29,2026-09-01,Pending,,Offer Pending
+A0639,C0639,J02,Referral,2026-09-16,26,2026-09-22,,,Not Offered,,Rejected at Screening
+A0280,C0280,J04,Job Board,2026-07-25,96,2026-07-27,,,Not Offered,,Rejected at Screening
+A0420,C0420,J06,LinkedIn,2026-08-24,35,2026-08-30,,,Not Offered,,Rejected at Screening
+A0007,C0007,J07,Career Website,2026-08-28,71,2026-08-30,2026-09-05,,Not Offered,,Rejected at Interview
+A0091,C0091,J05,Campus,2026-09-06,61,2026-09-07,2026-09-14,2026-09-15,Declined,,Offer Declined
+A0385,C0385,J01,Career Website,2026-08-27,96,2026-09-02,2026-09-05,,Not Offered,,Rejected at Interview
+A0605,C0605,J02,Career Website,2026-10-09,88,2026-10-12,,,Not Offered,,Rejected at Screening
+A0068,C0068,J01,Career Website,2026-09-08,,,,,Not Offered,,Application Pending
+A0789,C0789,J03,Career Website,2026-08-20,86,2026-08-26,2026-08-31,2026-09-07,Accepted,2026-09-24,Hired
+A0538,C0538,J02,Referral,2026-07-23,73,2026-07-29,,,Not Offered,,Rejected at Screening
+A0487,C0487,J03,Career Website,2026-10-09,49,2026-10-15,,,Not Offered,,Rejected at Screening
+A0311,C0311,J08,Job Board,2026-08-11,73,2026-08-14,2026-08-17,,Not Offered,,Rejected at Interview
+A0213,C0213,J08,Job Board,2026-10-17,65,2026-10-23,2026-11-02,2026-11-05,Declined,,Offer Declined
+A0148,C0148,J01,Job Board,2026-10-19,91,2026-10-22,,,Not Offered,,Rejected at Screening
+A0089,C0089,J04,Career Website,2026-10-04,95,2026-10-07,2026-10-13,2026-10-14,Declined,,Offer Declined
+A0613,C0613,J05,Referral,2026-07-20,72,2026-07-21,2026-07-28,,Not Offered,,Rejected at Interview
+A0602,C0602,J02,LinkedIn,2026-07-09,48,2026-07-11,,,Not Offered,,Rejected at Screening
+A0697,C0697,J07,Referral,2026-08-19,48,2026-08-24,,,Not Offered,,Rejected at Screening
+A0425,C0425,J07,Job Board,2026-08-03,74,2026-08-09,,,Not Offered,,Rejected at Screening
+A0435,C0435,J02,Job Board,2026-07-12,61,2026-07-13,2026-07-18,,Not Offered,,Rejected at Interview
+A0168,C0168,J04,Career Website,2026-08-09,68,2026-08-11,2026-08-21,,Not Offered,,Rejected at Interview
+A0765,C0765,J05,Career Website,2026-09-25,93,2026-09-27,2026-09-30,2026-10-02,Accepted,2026-10-06,Hired
+A0454,C0454,J03,Campus,2026-08-19,25,2026-08-20,,,Not Offered,,Rejected at Screening
+A0426,C0426,J01,LinkedIn,2026-07-19,76,2026-07-20,,,Not Offered,,Rejected at Screening
+A0800,C0800,J01,Job Board,2026-08-06,34,2026-08-07,2026-08-11,,Not Offered,,Rejected at Interview
+A0221,C0221,J01,Referral,2026-09-14,99,2026-09-16,2026-09-23,,Not Offered,,Rejected at Interview
+A0671,C0671,J07,Job Board,2026-08-01,91,2026-08-06,,,Not Offered,,Rejected at Screening
+A0575,C0575,J08, job board ,2026-08-05,75,2026-08-07,2026-08-17,,Not Offered,,Rejected at Interview
+A0785,C0785,J05,Referral,2026-07-22,98,2026-07-27,2026-08-06,,Not Offered,,Rejected at Interview
+A0693,C0693,J02,Job Board,2026-10-27,86,2026-10-31,,,Not Offered,,Rejected at Screening
+A0360,C0360,J03,Referral,2026-07-23,,,,,Not Offered,,Application Pending
+A0354,C0354,J04,LinkedIn,2026-08-14,52,2026-08-20,,,Not Offered,,Rejected at Screening
+A0761,C0761,J02,LinkedIn,2026-09-09,30,2026-09-13,2026-09-21,,Not Offered,,Rejected at Interview
+A0013,C0013,J03,LinkedIn,2026-08-18,84,2026-08-23,2026-08-25,,Not Offered,,Rejected at Interview
+A0728,C0728,J07,Job Board,2026-10-28,79,2026-11-02,2026-11-12,,Not Offered,,Rejected at Interview
+A0396,C0396,J03,Job Board,2026-10-17,47,2026-10-19,2026-10-26,,Not Offered,,Rejected at Interview
+A0738,C0738,J01,LinkedIn,2026-09-14,44,2026-09-20,,,Not Offered,,Rejected at Screening
+A0438,C0438,J03,Campus,2026-09-21,60,2026-09-25,,,Not Offered,,Rejected at Screening
+A0799,C0799,J08,Job Board,2026-10-29,33,2026-10-31,,,Not Offered,,Rejected at Screening
+A0408,C0408,J01,Career Website,2026-08-23,46,2026-08-27,2026-09-06,2026-09-13,Accepted,2026-09-24,Hired
+A0370,C0370,J03, linkedin ,2026-07-14,98,2026-07-20,2026-07-30,2026-08-06,Declined,,Offer Declined
+A0058,C0058,J02,Referral,2026-09-18,67,2026-09-19,,,Not Offered,,Rejected at Screening
+A0524,C0524,J04,LinkedIn,2026-10-05,95,2026-10-09,2026-10-12,2026-10-14,Declined,,Offer Declined
+A0620,C0620,J03,Job Board,2026-10-22,27,2026-10-27,,,Not Offered,,Rejected at Screening
+A0618,C0618,J02,Job Board,2026-10-26,,,,,Not Offered,,Application Pending
+A0326,C0326,J07,Career Website,2026-08-24,74,2026-08-25,2026-08-28,,Not Offered,,Rejected at Interview
+A0503,C0503,J06,Referral,2026-09-16,50,2026-09-22,2026-09-26,,Not Offered,,Rejected at Interview
+A0681,C0681,J03,Career Website,2026-09-15,25,2026-09-17,2026-09-27,,Not Offered,,Rejected at Interview
+A0404,C0404,J03,Job Board,2026-08-07,41,2026-08-09,,,Not Offered,,Rejected at Screening
+A0525,C0525,J03,Career Website,2026-07-17,55,2026-07-18,2026-07-23,2026-07-27,Accepted,2026-08-09,Hired
+A0090,C0090,J03,Job Board,2026-10-30,48,2026-11-01,,,Not Offered,,Rejected at Screening
+A0688,C0688,J04,Campus,2026-09-17,97,2026-09-21,2026-09-30,,Not Offered,,Rejected at Interview
+A0552,C0552,J07,Job Board,2026-09-12,37,2026-09-16,,,Not Offered,,Rejected at Screening
+A0086,C0086,J05,Career Website,2026-09-02,66,2026-09-04,2026-09-10,2026-09-15,Declined,,Offer Declined
+A0009,C0009,J05,Job Board,2026-10-08,32,2026-10-10,,,Not Offered,,Rejected at Screening
+A0201,C0201,J06,Referral,2026-09-28,86,2026-10-04,2026-10-13,2026-10-15,Accepted,2026-10-25,Hired
+A0285,C0285,J01,Referral,2026-09-13,99,2026-09-19,2026-09-26,2026-10-01,Declined,,Offer Declined
+A0228,C0228,J02,LinkedIn,2026-09-04,84,2026-09-08,2026-09-11,,Not Offered,,Rejected at Interview
+A0540,C0540,J03,Referral,2026-09-03,42,2026-09-07,2026-09-13,2026-09-15,Accepted,2026-09-22,Hired
+A0598,C0598,J04,Job Board,2026-07-18,69,2026-07-21,2026-07-30,,Not Offered,,Rejected at Interview
+A0200,C0200,J05,Career Website,2026-07-06,70,2026-07-11,,,Not Offered,,Rejected at Screening
+A0657,C0657,J02, career website ,2026-08-20,42,2026-08-21,,,Not Offered,,Rejected at Screening
+A0623,C0623,J01,Campus,2026-07-23,29,2026-07-25,2026-07-27,,Not Offered,,Rejected at Interview
+A0057,C0057,J04,Referral,2026-08-29,81,2026-09-02,2026-09-06,,Not Offered,,Rejected at Interview
+A0783,C0783,J08,LinkedIn,2026-07-17,29,2026-07-23,2026-07-26,,Not Offered,,Rejected at Interview
+A0095,C0095,J04,Job Board,2026-07-29,91,2026-08-02,2026-08-10,2026-08-15,Accepted,2026-08-22,Hired
+A0366,C0366,J01,LinkedIn,2026-09-02,69,2026-09-07,,,Not Offered,,Rejected at Screening
+A0457,C0457,J03,Career Website,2026-09-06,68,2026-09-10,,,Not Offered,,Rejected at Screening
+A0226,C0226,J03,Career Website,2026-08-04,82,2026-08-06,2026-08-14,,Not Offered,,Rejected at Interview
+A0633,C0633,J04,Career Website,2026-10-22,63,2026-10-23,2026-10-30,2026-11-06,Pending,,Offer Pending
+A0412,C0412,J05,Job Board,2026-08-03,61,2026-08-06,2026-08-16,,Not Offered,,Rejected at Interview
+A0721,C0721,J08,Job Board,2026-10-26,69,2026-10-27,,,Not Offered,,Rejected at Screening
+A0316,C0316,J08,Job Board,2026-10-12,93,2026-10-17,2026-10-22,,Not Offered,,Rejected at Interview
+A0745,C0745,J03,Job Board,2026-10-18,59,2026-10-21,,,Not Offered,,Rejected at Screening
+A0565,C0565,J07,Referral,2026-10-01,96,2026-10-06,,,Not Offered,,Rejected at Screening
+A0695,C0695,J07,LinkedIn,2026-09-05,63,2026-09-10,2026-09-20,2026-09-25,Accepted,2026-10-10,Hired
+A0143,C0143,J02,Job Board,2026-09-09,51,2026-09-14,,,Not Offered,,Rejected at Screening
+A0042,C0042,J03, linkedin ,2026-07-10,,,,,Not Offered,,Application Pending
+A0491,C0491,J03,Career Website,2026-09-16,56,2026-09-19,2026-09-25,,Not Offered,,Rejected at Interview
+A0116,C0116,J01,Job Board,2026-09-29,73,2026-10-03,,,Not Offered,,Rejected at Screening
+A0347,C0347,J07,Job Board,2026-07-06,37,2026-07-12,,,Not Offered,,Rejected at Screening
+A0453,C0453,J04,LinkedIn,2026-10-09,36,2026-10-11,,,Not Offered,,Rejected at Screening
+A0579,C0579,J03,Career Website,2026-08-27,48,2026-09-01,,,Not Offered,,Rejected at Screening
+A0151,C0151,J04,Job Board,2026-08-18,92,2026-08-21,2026-08-24,,Not Offered,,Rejected at Interview
+A0749,C0749,J02,LinkedIn,2026-07-25,29,2026-07-26,2026-07-31,,Not Offered,,Rejected at Interview
+A0588,C0588,J07,LinkedIn,2026-07-21,68,2026-07-23,,,Not Offered,,Rejected at Screening
+A0297,C0297,J05,LinkedIn,2026-09-08,,,,,Not Offered,,Application Pending
+A0003,C0003,J03,Career Website,2026-08-05,25,2026-08-07,2026-08-11,2026-08-18,Accepted,2026-08-24,Hired
+A0303,C0303,J03,LinkedIn,2026-07-01,64,2026-07-05,2026-07-09,2026-07-13,Accepted,2026-08-03,Hired
+A0663,C0663,J07,Career Website,2026-08-22,63,2026-08-26,,,Not Offered,,Rejected at Screening
+A0340,C0340,J06,Job Board,2026-09-11,69,2026-09-16,2026-09-23,,Not Offered,,Rejected at Interview
+A0520,C0520,J01,LinkedIn,2026-10-04,75,2026-10-09,,,Not Offered,,Rejected at Screening
+A0560,C0560,J04,LinkedIn,2026-08-03,53,2026-08-06,2026-08-14,,Not Offered,,Rejected at Interview
+A0005,C0005,J08,Career Website,2026-09-09,62,2026-09-15,,,Not Offered,,Rejected at Screening
+A0160,C0160,J08,LinkedIn,2026-09-06,52,2026-09-10,2026-09-17,2026-09-20,Declined,,Offer Declined
+A0328,C0328,J05,Referral,2026-09-17,75,2026-09-22,2026-10-01,,Not Offered,,Rejected at Interview
+A0470,C0470,J01,Job Board,2026-10-22,30,2026-10-23,,,Not Offered,,Rejected at Screening
+A0149,C0149,J01,Career Website,2026-08-21,79,2026-08-27,,,Not Offered,,Rejected at Screening
+A0512,C0512,J06,Career Website,2026-07-06,62,2026-07-12,,,Not Offered,,Rejected at Screening
+A0415,C0415,J01,Referral,2026-07-24,72,2026-07-28,2026-08-03,,Not Offered,,Rejected at Interview
+A0026,C0026,J01,LinkedIn,2026-09-07,82,2026-09-09,2026-09-14,,Not Offered,,Rejected at Interview
+A0125,C0125,J03,LinkedIn,2026-09-08,45,2026-09-09,2026-09-15,,Not Offered,,Rejected at Interview
+A0309,C0309,J03,Career Website,2026-10-14,42,2026-10-17,,,Not Offered,,Rejected at Screening
+A0547,C0547,J01,Career Website,2026-07-17,38,2026-07-18,,,Not Offered,,Rejected at Screening
+A0167,C0167,J01,Campus,2026-08-28,71,2026-08-29,2026-09-06,,Not Offered,,Rejected at Interview
+A0553,C0553,J02,Job Board,2026-08-06,94,2026-08-10,2026-08-12,,Not Offered,,Rejected at Interview
+A0460,C0460,J01,Career Website,2026-09-22,29,2026-09-26,2026-10-06,,Not Offered,,Rejected at Interview
+A0382,C0382,J01,Job Board,2026-07-14,44,2026-07-15,,,Not Offered,,Rejected at Screening
+A0763,C0763,J04,Career Website,2026-07-09,94,2026-07-15,2026-07-24,,Not Offered,,Rejected at Interview
+A0353,C0353,J01,Job Board,2026-10-05,42,2026-10-11,2026-10-21,,Not Offered,,Rejected at Interview
+A0743,C0743,J07,LinkedIn,2026-09-26,74,2026-09-30,2026-10-08,2026-10-15,Accepted,2026-10-29,Hired
+A0780,C0780,J03, job board ,2026-10-23,66,2026-10-25,2026-10-28,2026-11-01,Declined,,Offer Declined
+A0036,C0036,J08,LinkedIn,2026-07-28,89,2026-07-31,2026-08-03,,Not Offered,,Rejected at Interview
+A0725,C0725,J04,Job Board,2026-08-16,78,2026-08-18,,,Not Offered,,Rejected at Screening
+A0576,C0576,J03,Referral,2026-09-03,69,2026-09-07,,,Not Offered,,Rejected at Screening
+A0211,C0211,J01,LinkedIn,2026-09-05,74,2026-09-10,,,Not Offered,,Rejected at Screening
+A0189,C0189,J04,LinkedIn,2026-10-17,91,2026-10-18,,,Not Offered,,Rejected at Screening
+A0379,C0379,J02,Job Board,2026-08-22,72,2026-08-26,2026-08-29,,Not Offered,,Rejected at Interview
+A0769,C0769,J03,Campus,2026-07-28,30,2026-08-02,2026-08-08,2026-08-12,Accepted,2026-08-27,Hired
+A0452,C0452,J01, referral ,2026-07-01,82,2026-07-04,,,Not Offered,,Rejected at Screening
+A0130,C0130,J01,LinkedIn,2026-10-04,78,2026-10-06,,,Not Offered,,Rejected at Screening
+A0589,C0589,J05,Referral,2026-08-20,59,2026-08-24,,,Not Offered,,Rejected at Screening
+A0325,C0325,J03,Job Board,2026-09-19,48,2026-09-21,2026-09-23,,Not Offered,,Rejected at Interview
+A0043,C0043,J03,Referral,2026-08-25,41,2026-08-26,,,Not Offered,,Rejected at Screening
+A0120,C0120,J07,Job Board,2026-08-18,65,2026-08-24,,,Not Offered,,Rejected at Screening
+A0244,C0244,J06,Job Board,2026-09-27,87,2026-09-30,2026-10-06,2026-10-11,Accepted,2026-10-27,Hired
+A0166,C0166,J03,Career Website,2026-07-10,65,2026-07-15,2026-07-23,2026-07-27,Accepted,2026-08-10,Hired
+A0158,C0158,J06,Referral,2026-09-21,96,2026-09-22,2026-09-28,2026-10-01,Declined,,Offer Declined
+A0683,C0683,J08,LinkedIn,2026-08-06,98,2026-08-11,2026-08-18,,Not Offered,,Rejected at Interview
+A0710,C0710,J04,LinkedIn,2026-10-11,84,2026-10-12,,,Not Offered,,Rejected at Screening
+A0726,C0726,J01,LinkedIn,2026-09-21,27,2026-09-23,,,Not Offered,,Rejected at Screening
+A0180,C0180,J03,Career Website,2026-10-10,67,2026-10-12,,,Not Offered,,Rejected at Screening
+A0187,C0187,J02,Referral,2026-09-12,81,2026-09-16,,,Not Offered,,Rejected at Screening
+A0293,C0293,J02,Referral,2026-10-17,35,2026-10-23,,,Not Offered,,Rejected at Screening
+A0549,C0549,J01,Job Board,2026-09-03,40,2026-09-04,2026-09-14,,Not Offered,,Rejected at Interview
+A0729,C0729,J03,LinkedIn,2026-08-24,25,2026-08-29,,,Not Offered,,Rejected at Screening
+A0165,C0165,J05, linkedin ,2026-08-18,93,2026-08-24,2026-08-31,2026-09-07,Declined,,Offer Declined
+A0634,C0634,J06,Job Board,2026-09-04,96,2026-09-09,2026-09-11,,Not Offered,,Rejected at Interview
+A0171,C0171,J06,Job Board,2026-08-27,97,2026-09-02,2026-09-09,2026-09-10,Accepted,2026-09-23,Hired
+A0467,C0467,J01,LinkedIn,2026-09-12,88,2026-09-14,,,Not Offered,,Rejected at Screening
+A0292,C0292,J02,Career Website,2026-08-17,76,2026-08-21,,,Not Offered,,Rejected at Screening
+A0362,C0362,J03,Career Website,2026-09-28,76,2026-09-29,2026-10-03,2026-10-06,Accepted,2026-10-16,Hired
+A0152,C0152,J01,Referral,2026-10-21,95,2026-10-27,2026-11-01,2026-11-08,Accepted,2026-11-25,Hired
+A0049,C0049,J02,LinkedIn,2026-07-25,76,2026-07-28,2026-08-03,2026-08-08,Accepted,2026-08-29,Hired
+A0296,C0296,J07,LinkedIn,2026-10-24,97,2026-10-28,,,Not Offered,,Rejected at Screening
+A0381,C0381,J02,LinkedIn,2026-08-10,75,2026-08-16,2026-08-25,2026-08-26,Pending,,Offer Pending
+A0496,C0496,J03,Job Board,2026-10-16,93,2026-10-19,2026-10-21,,Not Offered,,Rejected at Interview
+A0233,C0233,J03,LinkedIn,2026-09-16,90,2026-09-20,2026-09-24,,Not Offered,,Rejected at Interview
+A0267,C0267,J03,Referral,2026-09-23,94,2026-09-25,2026-09-29,,Not Offered,,Rejected at Interview
+A0176,C0176,J01,Job Board,2026-08-26,92,2026-08-31,2026-09-06,2026-09-13,Accepted,2026-09-18,Hired
+A0314,C0314,J02,Referral,2026-09-30,79,2026-10-04,,,Not Offered,,Rejected at Screening
+A0004,C0004,J03,Career Website,2026-08-14,58,2026-08-15,,,Not Offered,,Rejected at Screening
+A0581,C0581,J05,Career Website,2026-07-02,47,2026-07-06,,,Not Offered,,Rejected at Screening
+A0312,C0312,J02,Campus,2026-07-24,95,2026-07-25,2026-07-30,,Not Offered,,Rejected at Interview
+A0469,C0469,J02,Career Website,2026-07-13,47,2026-07-14,2026-07-21,,Not Offered,,Rejected at Interview
+A0456,C0456,J01,Job Board,2026-07-29,69,2026-08-01,2026-08-07,2026-08-14,Accepted,2026-08-27,Hired
+A0562,C0562,J02,Referral,2026-10-11,91,2026-10-14,,,Not Offered,,Rejected at Screening
+A0543,C0543,J04,LinkedIn,2026-09-19,90,2026-09-20,2026-09-24,2026-09-26,Accepted,2026-10-12,Hired
+A0714,C0714,J06,Career Website,2026-09-22,34,2026-09-25,,,Not Offered,,Rejected at Screening
+A0682,C0682,J02,LinkedIn,2026-07-08,69,2026-07-09,2026-07-15,2026-07-16,Accepted,2026-08-02,Hired
+A0608,C0608,J02,Job Board,2026-08-26,56,2026-09-01,2026-09-04,,Not Offered,,Rejected at Interview
+A0498,C0498,J08,Referral,2026-07-19,32,2026-07-25,2026-08-04,2026-08-11,Accepted,2026-09-01,Hired
+A0335,C0335,J01,LinkedIn,2026-10-08,94,2026-10-11,,,Not Offered,,Rejected at Screening
+A0662,C0662,J04,Job Board,2026-07-24,65,2026-07-26,,,Not Offered,,Rejected at Screening
+A0672,C0672,J04,Career Website,2026-09-19,31,2026-09-21,,,Not Offered,,Rejected at Screening
+A0352,C0352,J08,Career Website,2026-07-17,86,2026-07-18,2026-07-21,2026-07-24,Declined,,Offer Declined
+A0593,C0593,J03,LinkedIn,2026-09-06,,,,,Not Offered,,Application Pending
+A0422,C0422,J04,Job Board,2026-09-05,83,2026-09-06,,,Not Offered,,Rejected at Screening
+A0344,C0344,J03,Career Website,2026-09-13,25,2026-09-19,,,Not Offered,,Rejected at Screening
+A0798,C0798,J04,Job Board,2026-10-24,62,2026-10-28,,,Not Offered,,Rejected at Screening
+A0533,C0533,J05,LinkedIn,2026-08-29,89,2026-09-03,2026-09-05,,Not Offered,,Rejected at Interview
+A0238,C0238,J04,Job Board,2026-09-13,86,2026-09-15,,,Not Offered,,Rejected at Screening
+A0023,C0023,J01,Career Website,2026-09-04,55,2026-09-07,2026-09-11,,Not Offered,,Rejected at Interview
+A0065,C0065,J03,Job Board,2026-09-09,82,2026-09-11,2026-09-17,,Not Offered,,Rejected at Interview
+A0194,C0194,J03,Referral,2026-10-24,35,2026-10-25,,,Not Offered,,Rejected at Screening
+A0299,C0299,J02,Referral,2026-09-11,74,2026-09-17,2026-09-21,,Not Offered,,Rejected at Interview
+A0022,C0022,J02,LinkedIn,2026-07-10,,,,,Not Offered,,Application Pending
+A0661,C0661,J06,Referral,2026-09-11,,,,,Not Offered,,Application Pending
+A0756,C0756,J01,Job Board,2026-10-08,82,2026-10-09,2026-10-11,,Not Offered,,Rejected at Interview
+A0455,C0455,J08,Job Board,2026-10-05,,,,,Not Offered,,Application Pending
+A0431,C0431,J03,Job Board,2026-09-06,97,2026-09-07,,,Not Offered,,Rejected at Screening
+A0356,C0356,J02,Referral,2026-08-01,95,2026-08-06,2026-08-08,,Not Offered,,Rejected at Interview
+A0486,C0486,J01,LinkedIn,2026-07-18,77,2026-07-19,2026-07-22,,Not Offered,,Rejected at Interview
+A0136,C0136,J07,LinkedIn,2026-07-09,84,2026-07-15,2026-07-19,2026-07-20,Accepted,2026-08-08,Hired
+A0555,C0555,J07,Career Website,2026-08-16,60,2026-08-22,2026-09-01,,Not Offered,,Rejected at Interview
+A0699,C0699,J02,Career Website,2026-10-30,63,2026-11-01,2026-11-08,,Not Offered,,Rejected at Interview
+A0427,C0427,J05,LinkedIn,2026-08-30,,,,,Not Offered,,Application Pending
+A0301,C0301,J08,Career Website,2026-09-20,59,2026-09-24,2026-10-02,,Not Offered,,Rejected at Interview
+A0024,C0024,J07,Referral,2026-08-01,85,2026-08-05,2026-08-13,2026-08-17,Accepted,2026-08-22,Hired
+A0643,C0643,J01,LinkedIn,2026-09-10,50,2026-09-14,,,Not Offered,,Rejected at Screening
+A0534,C0534,J07, job board ,2026-09-17,46,2026-09-22,2026-09-26,,Not Offered,,Rejected at Interview
+A0210,C0210,J05,Campus,2026-08-17,81,2026-08-18,2026-08-26,2026-08-29,Accepted,2026-09-05,Hired
